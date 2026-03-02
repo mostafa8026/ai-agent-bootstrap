@@ -1,0 +1,13 @@
+{
+  "ticketDetailHeader": "التذكرة رقم #{id}",
+  "ticketInProgressNotice": "بدأنا الفرز والمراجعة. سنرد قريبًا.",
+  "ticketReplyButton": "رد",
+  "ticketViewButton": "عرض التذكرة",
+  "fontRequestDefaultMessage": "الخطوط المطلوبة ({count}):\n{fonts}",
+  "previewTitle": "الصورة المرفوعة",
+  "regionTitle": "المنطقة {index}",
+  "footerFonts": "الخط",
+  "creditAdjustmentNotify": "تم {direction} رصيدك بمقدار {amount}\nالرصيد الجديد: {balance}\nالسبب: {reason}",
+  "creditAdjustmentDirectionIncrease": "زيادة",
+  "creditAdjustmentDirectionDecrease": "خفض"
+}

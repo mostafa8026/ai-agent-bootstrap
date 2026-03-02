@@ -1,0 +1,13 @@
+{
+  "ticketDetailHeader": "تیکت #{id}",
+  "ticketInProgressNotice": "بررسی و پیگیری تیکت شروع شده و به‌زودی پاسخ می‌دهیم.",
+  "ticketReplyButton": "پاسخ",
+  "ticketViewButton": "مشاهده تیکت",
+  "fontRequestDefaultMessage": "درخواست فونت‌ها ({count}):\n{fonts}",
+  "previewTitle": "تصویر ارسالی",
+  "regionTitle": "ناحیه {index}",
+  "footerFonts": "فونت",
+  "creditAdjustmentNotify": "اعتبار شما {direction} {amount}\nموجودی جدید: {balance}\nدلیل: {reason}",
+  "creditAdjustmentDirectionIncrease": "افزایش یافت به میزان",
+  "creditAdjustmentDirectionDecrease": "کاهش یافت به میزان"
+}

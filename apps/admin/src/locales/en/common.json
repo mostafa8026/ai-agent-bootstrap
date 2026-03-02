@@ -1,0 +1,1587 @@
+{
+  "brand": "AI Agent Admin",
+  "common": {
+    "actions": {
+      "cancel": "Cancel",
+      "confirm": "Confirm",
+      "readMore": "Read more",
+      "save": "Save",
+      "showLess": "Show less",
+      "working": "Saving..."
+    },
+    "noResults": "No results found",
+    "loading": "Loading...",
+    "yes": "Yes",
+    "no": "No"
+  },
+  "table": {
+    "rowsPerPage": "Rows per page:",
+    "paginationOf": "of {{total}}",
+    "paginationRange": "{{from}}–{{to}}",
+    "rowSelected": "{{count}} row selected",
+    "rowSelected_plural": "{{count}} rows selected"
+  },
+  "actions": {
+    "theme": "Toggle theme",
+    "language": "Language",
+    "collapseMenu": "Collapse menu",
+    "expandMenu": "Expand menu"
+  },
+  "languages": {
+    "en": "English",
+    "fa": "فارسی",
+    "ar": "Arabic"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "users": "Users",
+    "fonts": "Fonts",
+    "fontsList": "All fonts",
+    "fontSync": "Font sync",
+    "fontGroups": "Font groups",
+    "fontLinkStats": "Font link stats",
+    "audit": "Audit log",
+    "requests": "Requests",
+    "donations": "Donations",
+    "donationOptions": "Donation options",
+    "donationTransactions": "Donation transactions",
+    "tickets": "Tickets",
+    "messages": "Messages",
+    "botGroups": "Bot groups",
+    "telegramAds": "Telegram ads",
+    "telegramAdsClients": "Phone clients",
+    "telegramAdsGroups": "Groups",
+    "telegramAdsLogs": "Ad logs",
+    "telegramAdsSettings": "Ad settings",
+    "proxies": "Proxy pool",
+    "roles": "Roles",
+    "settings": "Settings",
+    "devops": "Devops",
+    "devopsOverview": "Overview",
+    "devopsSlowQueries": "Slow queries",
+    "userTrends": "User trends",
+    "userActivity": "User activity"
+  },
+  "auth": {
+    "title": "Sign in",
+    "subtitle": "Use your admin credentials to access the dashboard.",
+    "username": "Username",
+    "password": "Password",
+    "login": "Sign in",
+    "loginError": "Login failed. Check your username and password.",
+    "logout": "Logout",
+    "unknownUser": "Team member",
+    "forbiddenTitle": "Access denied",
+    "forbiddenMessage": "You do not have permission to view this section."
+  },
+  "overview": {
+    "title": "Overview",
+    "sections": {
+      "activity": "Activity",
+      "detection": "Detection",
+      "fonts": "Fonts",
+      "support": "Support",
+      "donations": "Donations"
+    },
+    "cards": {
+      "activeUsers": {
+        "label": "Active users",
+        "value": "1,280",
+        "delta": "+12%"
+      },
+      "fontsLive": {
+        "label": "Fonts live",
+        "value": "—",
+        "delta": "Current total"
+      },
+      "predictionAverage": {
+        "label": "Avg. prediction",
+        "value": "—",
+        "delta": "Rolling average",
+        "samples": "from {{count}} detections",
+        "low": "low {value}",
+        "more": "more {value}",
+        "seconds": "s",
+        "minutes": "m"
+      },
+      "regionDetectionAverage": {
+        "label": "Avg. region detection",
+        "value": "—",
+        "delta": "Rolling average",
+        "samples": "from {{count}} detections"
+      },
+      "feedbackAccuracy": {
+        "label": "Feedback accuracy",
+        "value": "—",
+        "valuePercent": "{{percent}}%",
+        "delta": "No feedback yet",
+        "samples": "from {{count}} feedbacks",
+        "correct": "Correct {{percent}}%",
+        "wrong": "Wrong {{percent}}%"
+      },
+      "regionPredictionAverage": {
+        "label": "Avg. region prediction",
+        "value": "—",
+        "delta": "Rolling average",
+        "samples": "from {{count}} regions"
+      },
+      "requests": {
+        "label": "Detections",
+        "value": "—",
+        "today": "Today",
+        "delta": "+0% vs yesterday",
+        "vs": "vs",
+        "yesterday": "yesterday"
+      },
+      "response": {
+        "label": "Avg. response",
+        "value": "—",
+        "delta": "No replies yet",
+        "samples": "from {{count}} tickets",
+        "vs": "vs",
+        "yesterday": "yesterday",
+        "today": "Today"
+      },
+      "donationsToman": {
+        "label": "Donations (Toman)",
+        "value": "—",
+        "today": "Today",
+        "delta": "+0% vs yesterday",
+        "vs": "vs",
+        "yesterday": "yesterday"
+      },
+      "fontDownloads": {
+        "label": "Font downloads",
+        "value": "—",
+        "today": "Today",
+        "delta": "+0% vs yesterday",
+        "vs": "vs",
+        "yesterday": "yesterday"
+      },
+      "fontLicenses": {
+        "label": "License requests",
+        "value": "—",
+        "today": "Today",
+        "delta": "+0% vs yesterday",
+        "vs": "vs",
+        "yesterday": "yesterday"
+      },
+      "donationsUsd": {
+        "label": "Donations (USD)",
+        "value": "—",
+        "today": "Today",
+        "delta": "+0% vs yesterday",
+        "vs": "vs",
+        "yesterday": "yesterday"
+      },
+      "usersTotal": {
+        "label": "Total users",
+        "value": "—",
+        "today": "Today",
+        "delta": "+0% vs yesterday",
+        "vs": "vs",
+        "yesterday": "yesterday"
+      }
+    }
+  },
+  "tickets": {
+    "title": "Support tickets",
+    "columns": {
+      "id": "Ticket",
+      "user": "User",
+      "state": "State",
+      "updated": "Updated",
+      "responseTime": "Response time"
+    },
+    "filters": {
+      "search": "Search across messages",
+      "user": "User",
+      "includeClosed": "Include closed tickets",
+      "clear": "Clear filters"
+    },
+    "state": {
+      "open": "Awaiting reply",
+      "inProgress": "In progress",
+      "answered": "Answered",
+      "answeredBack": "User replied",
+      "closed": "Closed"
+    },
+    "actions": {
+      "view": "Open"
+    }
+  },
+  "ticketDetail": {
+    "title": "Ticket #{{id}}",
+    "back": "Back to tickets",
+    "loading": "Loading ticket...",
+    "notFound": "Ticket not found.",
+    "state": {
+      "open": "Awaiting reply",
+      "inProgress": "In progress",
+      "answered": "Answered",
+      "answeredBack": "User replied",
+      "closed": "Closed"
+    },
+    "stateUpdated": "Ticket updated.",
+    "markAnswered": "Mark answered",
+    "markInProgress": "Mark in-progress",
+    "close": "Close ticket",
+    "updated": "Updated {{date}}",
+    "empty": "No messages yet.",
+    "admin": "Admin",
+    "user": "User",
+    "attachment": "Attachment",
+    "respond": "Reply to user",
+    "message": "Message (HTML supported)",
+    "buttonText": "Inline button text",
+    "buttonUrl": "Inline button URL",
+    "buttonCallback": "Inline button callback",
+    "buttonCallbackPlaceholder": "e.g. menu:detect or menu:tickets",
+    "buttonType": "Button action",
+    "buttonTypeUrl": "Open link",
+    "buttonTypeCallback": "Callback data",
+    "send": "Send reply",
+    "sent": "Reply queued for delivery.",
+    "validation": "Write a message before sending.",
+    "validationInlineButtonText": "Inline button #{{index}} needs a label.",
+    "validationInlineButtonUrl": "Inline button #{{index}} needs a URL.",
+    "validationInlineButtonUrlInvalid": "Inline button #{{index}} URL must start with http:// or https://.",
+    "validationInlineButtonCallback": "Inline button #{{index}} needs callback data.",
+    "validationInlineButtonCallbackLength": "Inline button #{{index}} callback must be 1–64 characters.",
+    "addReply": "Add reply button",
+    "addAttachment": "Add attachment",
+    "pasteAttachment": "Paste",
+    "markdownHint": "Markdown supported: **bold**, *italic*, `code`, [link](https://example.com)",
+    "sample": "sample",
+    "linkText": "link",
+    "updatedAt": "Updated at",
+    "notAllowed": "Ticket cannot be edited.",
+    "callbackPresets": {
+      "menuDetect": "Go to Detect fonts menu",
+      "menuDonate": "Go to Donations menu",
+      "menuTickets": "Go to Support tickets menu",
+      "menuSettings": "Go to Settings",
+      "menuBack": "Back to main menu"
+    }
+  },
+  "messages": {
+    "title": "Outbound messages",
+    "actions": {
+      "view": "Open",
+      "back": "Back to messages"
+    },
+    "filters": {
+      "all": "All",
+      "ticket": "Ticket ID",
+      "user": "User ID"
+    },
+    "columns": {
+      "ticket": "Ticket",
+      "target": "Recipient",
+      "username": "Username",
+      "state": "State",
+      "error": "Error",
+      "created": "Created",
+      "updated": "Updated",
+      "actions": "Actions"
+    },
+    "state": {
+      "init": "Init",
+      "ready": "Ready",
+      "in_progress": "In progress",
+      "sent": "Sent",
+      "error": "Error"
+    },
+    "detail": {
+      "title": "Message #{{id}}",
+      "invalidId": "Invalid message id.",
+      "loading": "Loading message...",
+      "notFound": "Message not found.",
+      "delivery": "Delivery",
+      "recipient": "Recipient",
+      "payload": "Payload",
+      "chatId": "Chat ID",
+      "ticketMessageId": "Ticket message ID",
+      "sentAt": "Sent at",
+      "telegramMessageId": "Telegram message ID",
+      "parseMode": "Parse mode",
+      "attachment": "Attachment",
+      "messageText": "Message text",
+      "inlineKeyboard": "Inline keyboard payload",
+      "raw": "Raw message JSON"
+    }
+  },
+  "botGroups": {
+    "title": "Bot groups",
+    "filters": {
+      "search": "Search by title or chat ID",
+      "type": "Type",
+      "status": "Status",
+      "all": "All"
+    },
+    "columns": {
+      "title": "Group",
+      "chatId": "Chat ID",
+      "type": "Type",
+      "status": "Status",
+      "recognition": "Recognition",
+      "language": "Language",
+      "created": "Created",
+      "updated": "Updated"
+    },
+    "recognition": {
+      "enabled": "Enabled",
+      "disabled": "Disabled"
+    },
+    "type": {
+      "general": "General",
+      "admin": "Admin"
+    },
+    "status": {
+      "active": "Active",
+      "pending_auth": "Pending auth",
+      "removed": "Removed"
+    }
+  },
+  "telegramAds": {
+    "clients": {
+      "title": "Phone clients",
+      "deleteConfirm": "Delete this phone client? Existing session data and assignments will be removed.",
+      "form": {
+        "label": "Label",
+        "phoneNumber": "Phone number",
+        "add": "Add client"
+      },
+      "columns": {
+        "phone": "Phone",
+        "status": "Status",
+        "account": "Telegram account",
+        "groups": "Groups",
+        "lastLoginAt": "Last login",
+        "lastUsedAt": "Last used",
+        "actions": "Actions"
+      },
+      "status": {
+        "logged_out": "Logged out",
+        "pending_code": "Pending code",
+        "pending_password": "Pending 2FA",
+        "logged_in": "Logged in"
+      },
+      "actions": {
+        "startLogin": "Start login",
+        "logout": "Logout",
+        "delete": "Delete"
+      },
+      "loginDialog": {
+        "title": "Phone login flow",
+        "codeHint": "Telegram sent a login code to {{phone}}. Enter the code to continue.",
+        "passwordHint": "This account has two-step verification enabled. Enter the account password.",
+        "code": "Login code",
+        "password": "Password",
+        "submitCode": "Submit code",
+        "submitPassword": "Submit password"
+      }
+    },
+    "groups": {
+      "title": "Advertising groups",
+      "deleteConfirm": "Delete this group and all of its phone-client assignments?",
+      "clientNotLoggedIn": "not logged in",
+      "moreClients": "+{{count}} more",
+      "columns": {
+        "group": "Group",
+        "language": "Language",
+        "active": "Active",
+        "clients": "Phone clients",
+        "senderPhoneClient": "Sender phone clients",
+        "updatedAt": "Updated",
+        "actions": "Actions"
+      },
+      "actions": {
+        "add": "Add group",
+        "edit": "Edit",
+        "delete": "Delete",
+        "viewTargets": "View targets"
+      },
+      "dialog": {
+        "addTitle": "Add group",
+        "editTitle": "Edit group"
+      },
+      "form": {
+        "chatId": "Telegram group ID",
+        "title": "Title",
+        "language": "Group language",
+        "clients": "Subscribed phone clients",
+        "senderPhoneClient": "Sender phone clients",
+        "active": "Active"
+      }
+    },
+    "groupDetail": {
+      "title": "Targeted users",
+      "back": "Back to groups",
+      "invalidId": "Invalid group ID.",
+      "removeConfirm": "Remove user {{userId}} from targeted users? They can be advertised again.",
+      "subtitle": "Users who have already received ad messages from {{group}} ({{chatId}}).",
+      "subtitleLoading": "Loading group details...",
+      "actions": {
+        "remove": "Remove from targets"
+      },
+      "labels": {
+        "language": "Language",
+        "active": "Active",
+        "total": "Total: {{count}} users"
+      },
+      "filters": {
+        "phoneClient": "Phone client",
+        "query": "Search by Telegram user ID",
+        "from": "From date",
+        "to": "To date",
+        "all": "All"
+      },
+      "columns": {
+        "createdAt": "First ad time",
+        "telegramUserId": "Telegram user",
+        "phoneClient": "Phone client"
+      }
+    },
+    "logs": {
+      "title": "Advertisement logs",
+      "filters": {
+        "phoneClient": "Phone client",
+        "group": "Group",
+        "status": "Status",
+        "query": "Search",
+        "from": "From date",
+        "to": "To date",
+        "all": "All"
+      },
+      "columns": {
+        "photo": "Photo",
+        "lastEventAt": "Last event",
+        "status": "Status",
+        "flow": "Flow",
+        "stepCountValue": "{{count}} steps",
+        "group": "Group",
+        "phoneClient": "Phone client",
+        "targetUser": "Target user",
+        "latestMessage": "Latest message",
+        "level": "Level",
+        "action": "Action",
+        "createdAt": "Time",
+        "message": "Message"
+      },
+      "level": {
+        "info": "Info",
+        "success": "Success",
+        "warning": "Warning",
+        "error": "Error"
+      },
+      "status": {
+        "completed": "Completed",
+        "failed": "Failed",
+        "skipped": "Skipped",
+        "in_progress": "In progress"
+      },
+      "actions": {
+        "openFlow": "Open flow details"
+      },
+      "lightboxTitle": "Source media preview"
+    },
+    "settings": {
+      "title": "Advertisement messages",
+      "subtitle": "Configure the three user-facing ad messages per language.",
+      "saved": "Settings saved successfully.",
+      "fields": {
+        "greeting": "Greeting message",
+        "resultIntro": "Result intro message",
+        "promo": "Promotion message"
+      }
+    },
+    "logFlowDetail": {
+      "title": "Ad flow details",
+      "back": "Back to logs",
+      "invalidId": "Invalid flow ID.",
+      "subtitle": "All related step logs for flow {{flowId}}.",
+      "subtitleLoading": "Loading flow details...",
+      "photoTitle": "Source media",
+      "openMedia": "Open media",
+      "detailDialogTitle": "Step details",
+      "actions": {
+        "openDetails": "Open details",
+        "copyLogs": "Copy logs"
+      },
+      "copy": {
+        "success": "Copied {{count}} logs with payload.",
+        "failed": "Could not copy logs. Check clipboard permission and try again."
+      },
+      "labels": {
+        "steps": "{{count}} steps",
+        "target": "Target: {{target}}",
+        "groupValue": "Group: {{group}}",
+        "clientValue": "Phone client: {{client}}",
+        "startedAtValue": "Started: {{value}}",
+        "lastEventAtValue": "Last event: {{value}}"
+      },
+      "columns": {
+        "createdAt": "Time",
+        "level": "Level",
+        "action": "Action",
+        "message": "Message"
+      }
+    }
+  },
+  "usersTrends": {
+    "title": "User registrations",
+    "dailyRegistrations": "Daily registrations",
+    "empty": "No registration data yet"
+  },
+  "usersActivity": {
+    "title": "User activity",
+    "details": "Details",
+    "detailsTitle": "Activity #{{id}}",
+    "filters": {
+      "user": "User ID",
+      "type": "Type",
+      "message": "Message contains",
+      "from": "From date",
+      "to": "To date",
+      "clear": "Clear",
+      "all": "All"
+    },
+    "columns": {
+      "name": "English Name",
+      "user": "User",
+      "type": "Type",
+      "text": "Text",
+      "feedback": "Feedback",
+      "correctedFont": "Correct font",
+      "topFonts": "Top fonts",
+      "previews": "Previews",
+      "createdAt": "Created"
+    },
+    "types": {
+      "text": "Text",
+      "photo": "Photo",
+      "feedback": "Feedback"
+    },
+    "feedback": {
+      "correct": "Correct",
+      "wrong": "Wrong"
+    },
+    "previewOriginal": "Uploaded image",
+    "openFont": "Open font details",
+    "changeLog": {
+      "title": "Change log",
+      "actions": {
+        "feedback_created": "Feedback created",
+        "feedback_updated": "Feedback updated",
+        "unknown": "Updated"
+      }
+    }
+  },
+  "audit": {
+    "title": "Audit log",
+    "systemActor": "System",
+    "fontLabel": "Font",
+    "unknownResource": "Unknown resource",
+    "filters": {
+      "user": "User",
+      "resource": "Resource",
+      "fonts": "Fonts",
+      "telegramAds": "Telegram ads",
+      "action": "Action",
+      "changedField": "Changed field",
+      "resourceId": "Resource ID",
+      "search": "Search actor or font",
+      "from": "From date",
+      "to": "To date",
+      "all": "All",
+      "clear": "Clear"
+    },
+    "columns": {
+      "createdAt": "Time",
+      "actor": "Actor",
+      "resource": "Resource",
+      "action": "Action",
+      "changed": "Changes"
+    },
+    "actions": {
+      "viewDetails": "View details",
+      "fontUpdate": "Font updated",
+      "fontBatchUpdate": "Batch update",
+      "fontPreviewUpdate": "Preview updated",
+      "fontGroupAssign": "Group assignment",
+      "fontGroupRemove": "Group removed",
+      "fontDelete": "Font deleted",
+      "fontReplace": "Field replace",
+      "telegramAdAdvertisement": "Telegram advertisement"
+    },
+    "fields": {
+      "isReviewed": "isReviewed",
+      "name": "name",
+      "farsiName": "farsiName",
+      "license": "license",
+      "licenseUrl": "licenseUrl",
+      "isFree": "isFree",
+      "groupId": "groupId",
+      "previewPath": "previewPath"
+    },
+    "detailsTitle": "Audit details",
+    "details": {
+      "action": "Action",
+      "actor": "Actor",
+      "resource": "Resource",
+      "timestamp": "Timestamp",
+      "before": "Before",
+      "after": "After",
+      "meta": "Meta"
+    }
+  },
+  "activity": "Activity",
+  "users": {
+    "title": "Bot users",
+    "filters": {
+      "search": "Search name, username or Telegram ID",
+      "language": "Language",
+      "clear": "Clear filters",
+      "all": "All languages"
+    },
+    "columns": {
+      "id": "ID",
+      "name": "Name",
+      "username": "Username",
+      "language": "Language",
+      "roles": "Roles",
+      "access": "Access",
+      "authUsername": "Login username",
+      "createdAt": "Joined",
+      "lastSeen": "Last seen",
+      "activity": "Activity",
+      "invited": "Invited users"
+    },
+    "actions": {
+      "delete": "Delete",
+      "message": "Message",
+      "access": "Access",
+      "activities": "User activities",
+      "tickets": "User tickets",
+      "details": "User details"
+    },
+    "types": {
+      "admin": "Admin",
+      "regular": "Regular user"
+    },
+    "access": {
+      "title": "Manage access",
+      "roles": "Roles",
+      "loadingRoles": "Loading roles...",
+      "username": "Login username",
+      "password": "Password",
+      "passwordHint": "Leave empty to keep the current password (minimum 6 characters).",
+      "save": "Save",
+      "cancel": "Cancel",
+      "success": "Access updated."
+    },
+    "details": {
+      "title": "User details",
+      "profile": "Profile",
+      "stats": "Stats",
+      "telegramId": "Telegram ID",
+      "firstName": "First name",
+      "lastName": "Last name",
+      "donationCurrency": "Donation currency",
+      "activities": "Activities",
+      "tickets": "Tickets",
+      "donations": "Donations",
+      "invited": "Invited users",
+      "invitedEmpty": "No users yet.",
+      "rulesAccepted": "Rules accepted",
+      "rulesAcceptedVersion": "Rules version accepted",
+      "rulesAcceptedAt": "Rules accepted at",
+      "channelJoined": "Channel joined",
+      "channelJoinedAt": "Channel joined at",
+      "transactions": "Transactions",
+      "invalidId": "Invalid user ID."
+    },
+    "deleteConfirm": {
+      "title": "Remove user",
+      "body": "Are you sure you want to remove this user and all related data? This cannot be undone.",
+      "cancel": "Cancel",
+      "confirm": "Yes, remove",
+      "success": "User and related data removed."
+    },
+    "messageDialog": {
+      "titleSingle": "Message {{name}}",
+      "titleBroadcast": "Broadcast message",
+      "recipientSingle": "Sending to {{name}} (User #{{id}})",
+      "recipientBroadcast": "Sending to {{count}} filtered users.",
+      "placeholder": "Message to send (Markdown supported)",
+      "inlineButtons": "Inline buttons",
+      "addButton": "Add button",
+      "removeButton": "Remove",
+      "attachment": "Add attachment",
+      "pasteAttachment": "Paste",
+      "buttonLabel": "Send",
+      "broadcastTrigger": "Message filtered users",
+      "successSingle": "Message queued for delivery.",
+      "successBroadcast": "Broadcast queued for {{count}} users.",
+      "validation": "Write a message before sending.",
+      "validationInlineButtonText": "Inline button #{{index}} needs a label.",
+      "validationInlineButtonUrl": "Inline button #{{index}} needs a URL.",
+      "validationInlineButtonUrlInvalid": "Inline button #{{index}} URL must start with http:// or https://.",
+      "validationInlineButtonCallback": "Inline button #{{index}} needs callback data.",
+      "validationInlineButtonCallbackLength": "Inline button #{{index}} callback must be 1–64 characters.",
+      "cancel": "Cancel"
+    }
+  },
+  "fonts": {
+    "title": "Fonts catalog",
+    "description": "Fetch dataset fonts from Fontractor and cache their metadata.",
+    "syncPage": {
+      "title": "Font sync",
+      "description": "Start sync jobs and preview regeneration for the fonts catalog."
+    },
+    "actions": {
+      "sync": "Sync",
+      "retrySync": "Retry sync",
+      "glyphSync": "Glyph sync",
+      "randomPreview": "Random 3-word text",
+      "deleteFlagged": "Remove flagged from Fontractor",
+      "pathsCleanup": "Clean dataset files",
+      "postProcess": "Post-process",
+      "regeneratePreviews": "Regenerate previews",
+      "search": "Search",
+      "searchShort": "",
+      "markReviewed": "I've checked",
+      "reviewed": "Checked",
+      "flag": "Flag",
+      "flagged": "Flagged",
+      "preview": "Preview",
+      "updatePreview": "Update preview",
+      "details": "Details",
+      "download": "Download",
+      "delete": "Delete"
+    },
+    "searchByFile": {
+      "button": "Search by font file",
+      "loading": "Hashing font...",
+      "error": "Could not create a hash from this font.",
+      "unsupported": "This browser does not support hashing files."
+    },
+    "delete": {
+      "success": "Successfully deleted {{count}} fonts.",
+      "confirmBulk": "Are you sure you want to delete {{count}} selected fonts? This cannot be undone.",
+      "confirmSingle": "Are you sure you want to delete this font? This cannot be undone.",
+      "error": "Failed to delete fonts."
+    },
+    "status": {
+      "idle": "Idle",
+      "running": "Running",
+      "completed": "Completed",
+      "error": "Error"
+    },
+    "sync": {
+      "progress": "Sync progress",
+      "processed": "Processed",
+      "new": "New",
+      "updated": "Updated",
+      "deleted": "Deleted duplicates",
+      "summary": "Processed {{processed}} fonts of {{total}} ({{created}} new, {{updated}} updated, {{deleted}} deleted)",
+      "remaining": "Remaining",
+      "message": "Details",
+      "error": "Last error",
+      "errorAt": "Error time",
+      "failed": "Font sync failed",
+      "latestCreated": "Latest created",
+      "latestUpdated": "Latest updated",
+      "latestDeleted": "Latest deleted",
+      "latestEmpty": "No fonts yet.",
+      "latestUnknown": "Unknown font"
+    },
+    "previews": {
+      "progress": "Preview regeneration",
+      "processed": "Processed",
+      "updated": "Updated",
+      "failed": "Failed",
+      "remaining": "Remaining",
+      "message": "Details",
+      "error": "Last error",
+      "errorAt": "Error time",
+      "summary": "Processed {{processed}} of {{total}} ({{updated}} updated, {{failed}} failed)",
+      "bulkTitle": "Preview text for search results",
+      "bulkLimit": "This search matches {{count}} fonts. Narrow your search to {{limit}} or fewer to update previews.",
+      "bulkEmpty": "No fonts match the current search.",
+      "regenerateRunning": "Regenerating previews...",
+      "regenerateSuccess": "Regenerated previews for {{updated}} of {{processed}} fonts ({{failed}} failed).",
+      "regenerateError": "Failed to regenerate previews."
+    },
+    "postProcess": {
+      "progress": "Post-processing",
+      "processed": "Processed",
+      "updated": "Updated",
+      "deleted": "Deleted",
+      "failed": "Failed",
+      "remaining": "Remaining",
+      "message": "Details",
+      "error": "Last error",
+      "errorAt": "Error time",
+      "summary": "Processed {{processed}} of {{total}} ({{updated}} updated, {{deleted}} deleted, {{failed}} failed)",
+      "running": "Post-processing...",
+      "failedMessage": "Post-processing failed."
+    },
+    "glyphSync": {
+      "progress": "Glyph coverage sync",
+      "processed": "Processed",
+      "found": "Below 60%",
+      "flagged": "Flagged",
+      "failed": "Failed",
+      "remaining": "Remaining",
+      "message": "Details",
+      "error": "Last error",
+      "errorAt": "Error time",
+      "summary": "Processed {{processed}} of {{total}} ({{found}} below threshold, {{flagged}} flagged, {{failed}} failed)",
+      "running": "Syncing glyph coverage...",
+      "failedMessage": "Glyph sync failed.",
+      "latestTitle": "Latest low-coverage fonts",
+      "latestEmpty": "No low-coverage fonts found yet.",
+      "unknown": "Unknown font"
+    },
+    "deleteFlagged": {
+      "title": "Remove flagged fonts from Fontractor",
+      "confirm": "This removes flagged fonts from Fontractor only (database entries remain). Continue?",
+      "confirmSecondary": "This cannot be undone in Fontractor. Remove every flagged font from Fontractor?",
+      "confirmAction": "Remove from Fontractor",
+      "progress": "Flagged Fontractor removal",
+      "processed": "Processed",
+      "deleted": "Removed",
+      "failed": "Failed",
+      "remaining": "Remaining",
+      "message": "Details",
+      "error": "Last error",
+      "abortMessage": "Request aborted during the job. Details: {{message}}",
+      "errorAt": "Error time",
+      "summary": "Processed {{processed}} of {{total}} ({{deleted}} removed, {{failed}} failed)",
+      "retrying": "Retrying in {{seconds}}...",
+      "collecting": "Collecting flagged fonts...",
+      "running": "Removing flagged fonts from Fontractor...",
+      "failedMessage": "Flagged Fontractor removal failed."
+    },
+    "pathsCleanup": {
+      "title": "Remove orphan dataset files",
+      "confirm": "This deletes dataset files that do not exist in the fonts database. Continue?",
+      "confirmSecondary": "This cannot be undone in Fontractor. Remove all orphan dataset files?",
+      "confirmAction": "Remove orphan files",
+      "progress": "Dataset cleanup",
+      "processed": "Processed",
+      "deleted": "Deleted",
+      "kept": "Kept",
+      "missing": "Missing",
+      "missingInStream": "DB-only (not in dataset)",
+      "failed": "Failed",
+      "remaining": "Remaining",
+      "message": "Details",
+      "error": "Last error",
+      "abortMessage": "Request aborted during the job. Details: {{message}}",
+      "errorAt": "Error time",
+      "summary": "Processed {{processed}} of {{total}} ({{deleted}} deleted, {{kept}} kept, {{missing}} missing, {{missingInStream}} db-only, {{failed}} failed)",
+      "retrying": "Retrying in {{seconds}}...",
+      "latestDeleted": "Latest deleted",
+      "latestKept": "Latest kept",
+      "latestMissingInStream": "Latest db-only",
+      "latestEmpty": "No paths yet.",
+      "dryRunLabel": "Dry run",
+      "dryRunBadge": "Dry run",
+      "running": "Cleaning dataset files...",
+      "failedMessage": "Dataset cleanup failed."
+    },
+    "columns": {
+      "name": "English name",
+      "font": "Font",
+      "family": "Family",
+      "farsiName": "Farsi name",
+      "groupCandidate": "Group candidate",
+      "designer": "Designer",
+      "license": "License",
+      "licenseUrl": "License URL",
+      "free": "Free",
+      "linkStats": "Link stats",
+      "file": "File",
+      "hash": "Hash",
+      "language": "Language",
+      "subfamily": "Subfamily",
+      "panose": "Panose",
+      "preview": "Preview",
+      "reviewed": "Reviewed",
+      "flagged": "Flagged"
+    },
+    "filters": {
+      "withoutGroups": "Without groups",
+      "group": "Group",
+      "groupSearchPlaceholder": "Search groups by name...",
+      "exact": "Exact match",
+      "reviewed": "Reviewed",
+      "allReviewed": "All",
+      "reviewedOnly": "Reviewed",
+      "notReviewed": "Not reviewed",
+      "flagged": "Flagged",
+      "flaggedAll": "All",
+      "flaggedOnly": "Flagged",
+      "notFlagged": "Not flagged"
+    },
+    "batch": {
+      "title": "Batch edit fonts",
+      "working": "Updating...",
+      "success": "Fonts updated successfully.",
+      "error": "Failed to update fonts."
+    },
+    "labels": {
+      "trained": "Trained",
+      "groupCandidate": "Candidate"
+    },
+    "stats": {
+      "title": "Stats",
+      "more": "More",
+      "less": "Less",
+      "reviewed": "Reviewed",
+      "groups": "Groups",
+      "withoutGroups": "No group",
+      "licensed": "Licensed",
+      "free": "Free",
+      "neither": "Neither"
+    },
+    "cached": "Total",
+    "unreviewed": "Unreviewed",
+    "detail": {
+      "title": "Font details",
+      "back": "Back to fonts",
+      "editTitle": "Edit font details",
+      "specs": "Specifications",
+      "fullName": "Full name",
+      "licenseUrl": "License URL",
+      "path": "Path",
+      "createdAt": "Created at",
+      "updatedAt": "Updated at",
+      "loading": "Loading font…",
+      "noPreview": "No preview available",
+      "previewText": "Preview sample text",
+      "previewUpdating": "Updating preview…",
+      "glyphsTitle": "Supported glyphs",
+      "glyphsAnalyze": "Analyze glyphs",
+      "glyphsLoading": "Analyzing glyphs…",
+      "glyphsHint": "Run analysis to see supported glyphs.",
+      "glyphsCount": "{{count}} glyphs found",
+      "glyphsEmpty": "No glyphs found.",
+      "openLicense": "Open license",
+      "save": "Save changes",
+      "saving": "Saving…",
+      "saved": "Changes saved.",
+      "groupCandidate": "Group candidate",
+      "similar": "Similar fonts (by panose)",
+      "similarEmpty": "No similar fonts found."
+    },
+    "replace": {
+      "title": "Batch rename fonts",
+      "nameTitle": "Replace in English name",
+      "farsiTitle": "Replace in Farsi name",
+      "search": "Search for",
+      "replaceWith": "Replace with",
+      "run": "Run replace",
+      "working": "Applying…",
+      "updated": "{{count}} fonts updated",
+      "hint": "Useful when normalizing naming, e.g. replace “arial” with “Arial”.",
+      "confirmTitle": "Confirm replace",
+      "confirmBody": "Replace all occurrences of “{{search}}” with “{{replace}}” in {{field}}?",
+      "fieldName": "English name",
+      "fieldFarsiName": "Farsi name",
+      "readMore": "Read more",
+      "showLess": "Show less"
+    },
+    "grouping": {
+      "title": "Bulk actions",
+      "selected": "{{count}} selected",
+      "actions": {
+        "label": "Actions",
+        "group": "Group selected fonts",
+        "create": "Create new group",
+        "move": "Move to existing group",
+        "batchEdit": "Batch edit",
+        "next": "Continue",
+        "back": "Back",
+        "confirm": "Confirm changes"
+      },
+      "newGroup": "New group",
+      "noGroup": "No group",
+      "errors": {
+        "apply": "Failed to apply group changes."
+      },
+      "confirm": {
+        "createTitle": "Confirm new group",
+        "moveTitle": "Confirm group move",
+        "subtitle": "{{count}} fonts will be updated.",
+        "oldGroup": "Old group",
+        "newGroup": "New group",
+        "remove": "Remove from batch",
+        "addBack": "Add back",
+        "removedTitle": "Removed fonts ({{count}})",
+        "candidate": "Candidate",
+        "candidateLocked": "Candidate must stay in the group.",
+        "skipped": "{{count}} fonts are already in the target group.",
+        "nothing": "No fonts will be updated."
+      },
+      "progress": {
+        "title": "Applying group changes",
+        "subtitle": "We are updating the selected fonts now.",
+        "creating": "Creating the new group…",
+        "moving": "Moving fonts to the target group…",
+        "cleanup": "Cleaning up old groups…"
+      },
+      "done": {
+        "title": "Group changes applied",
+        "subtitle": "Moved {{count}} fonts.",
+        "skipped": "{{count}} fonts were already in the target group.",
+        "deleted": "Removed {{count}} empty groups.",
+        "created": "Created a new group and moved {{count}} fonts.",
+        "moved": "Moved {{count}} fonts to the selected group.",
+        "reviewLabel": "Mark moved fonts as reviewed",
+        "reviewApplying": "Updating reviewed status...",
+        "reviewError": "Failed to update reviewed status."
+      },
+      "warnings": {
+        "mixedGroups": "Selected fonts belong to multiple groups. Filter to one group before editing."
+      },
+      "updatedGroup": "Updated {{count}} fonts in this group.",
+      "success": "Group saved.",
+      "selection": {
+        "title": "Select font group",
+        "search": "Search groups...",
+        "select": "Select group"
+      }
+    },
+    "groupDialog": {
+      "title": "Group fonts",
+      "loading": "Loading group...",
+      "previewTitle": "Preview text for group",
+      "previewUpdate": "Update all previews",
+      "previewUpdating": "Updating previews…",
+      "previewUpdated": "Updated {{count}} previews.",
+      "previewFailed": "Failed to update {{count}} previews.",
+      "reviewUpdated": "Updated review status for {{count}} fonts.",
+      "reviewAll": "Mark all reviewed",
+      "reviewWorking": "Marking as reviewed…",
+      "reviewEmpty": "Add fonts to the group first.",
+      "candidate": "Candidate",
+      "members": "Other fonts",
+      "empty": "No other fonts in this group."
+    }
+  },
+  "fontStats": {
+    "title": "Font link stats",
+    "downloads": "Downloads",
+    "licenses": "License redirects",
+    "dailyTitle": "Daily clicks",
+    "topFonts": "Top fonts",
+    "empty": "No link activity yet.",
+    "unknown": "Unknown font"
+  },
+  "fontGroups": {
+    "title": "Font groups",
+    "subtitle": "Bundle look-alike fonts under a single candidate.",
+    "loading": "Loading groups…",
+    "empty": "No font groups yet.",
+    "actions": {
+      "add": "New group",
+      "batchEdit": "Batch edit",
+      "edit": "Edit",
+      "delete": "Delete",
+      "save": "Save group",
+      "details": "View details",
+      "removeFromGroup": "Remove from group",
+      "makeCandidate": "Make candidate",
+      "preview": "Preview group",
+      "openFonts": "View fonts",
+      "prev": "Previous",
+      "go": "Go",
+      "next": "Next",
+      "loadMore": "Load more",
+      "searchPlaceholder": "Search by group name or candidate..."
+    },
+    "merge": {
+      "selected": "{{count}} selected",
+      "actions": {
+        "start": "Merge groups",
+        "selectGroup": "Select group {{name}} for merge",
+        "next": "Continue",
+        "back": "Back",
+        "confirm": "Merge now",
+        "finish": "Finish"
+      },
+      "steps": {
+        "selectedTitle": "Step 1: Selected groups",
+        "selectedSubtitle": "{{count}} groups are selected for merge.",
+        "survivorTitle": "Step 2: Choose surviving group",
+        "survivorSubtitle": "Pick the group that should survive after merge.",
+        "confirmTitle": "Step 3: Confirm merge",
+        "confirmSubtitle": "{{count}} groups will be merged into the surviving group.",
+        "applyingTitle": "Merging groups",
+        "doneTitle": "Merge completed"
+      },
+      "labels": {
+        "oldGroup": "Old group",
+        "newGroup": "Surviving group",
+        "deleteNotice": "All other selected groups will be deleted after moving their fonts.",
+        "fontsWillMove": "{{count}} unique fonts will be included in this merge."
+      },
+      "errors": {
+        "minSelection": "Select at least 2 groups to merge.",
+        "survivorRequired": "Select the surviving group.",
+        "noFonts": "No fonts found in selected groups.",
+        "apply": "Failed to merge groups."
+      },
+      "progress": {
+        "subtitle": "Moving fonts into the surviving group and cleaning up old groups..."
+      },
+      "done": {
+        "subtitle": "Merged {{count}} groups into one.",
+        "moved": "Moved {{count}} fonts.",
+        "skipped": "{{count}} fonts were already in the surviving group.",
+        "deleted": "Deleted {{count}} old groups."
+      }
+    },
+    "dialog": {
+      "createTitle": "Create font group",
+      "editTitle": "Edit font group"
+    },
+    "batchEdit": {
+      "title": "Batch edit fonts",
+      "description": "Update the selected fields for every font in this group.",
+      "apply": "Apply to all",
+      "success": "Updated {{count}} fonts."
+    },
+    "renamePrompt": {
+      "title": "Update group name?",
+      "message": "The group name is \"{{current}}\". Change it to \"{{next}}\"?",
+      "confirm": "Update name",
+      "cancel": "Keep current"
+    },
+    "fields": {
+      "name": "Group name",
+      "candidate": "Candidate font",
+      "useCandidateForPreview": "Use candidate font for preview generation",
+      "useCandidateForPreviewHint": "When disabled, previews are rendered using the exact matched font while names still show the group candidate.",
+      "members": "Group members",
+      "membersHint": "Select all fonts that should be treated as look-alikes.",
+      "addMembersFirst": "Add members first"
+    },
+    "labels": {
+      "candidate": "Candidate",
+      "members": "Members",
+      "exactPreview": "Exact preview",
+      "count": "{{count}} fonts",
+      "page": "Page {{page}} of {{total}}",
+      "pageInput": "Page",
+      "more": "+{{count}} more",
+      "searchCount": "Results: {{count}} groups",
+      "noCandidate": "No candidate selected.",
+      "unknown": "Unknown font",
+      "groupFallback": "Group #{{id}}"
+    },
+    "validation": {
+      "candidate": "Pick a candidate font."
+    }
+  },
+  "requests": {},
+  "donations": {
+    "title": "Donations",
+    "transactionsTitle": "Transactions",
+    "transactionsSubtitle": "Filter and review donation payments.",
+    "leaderboardTitle": "Top supporters",
+    "refresh": "Refresh",
+    "loading": "Loading...",
+    "noData": "No donations yet.",
+    "filters": {
+      "user": "User",
+      "status": "Status",
+      "currency": "Currency",
+      "from": "From date",
+      "to": "To date",
+      "min": "Min amount",
+      "max": "Max amount",
+      "all": "All",
+      "clear": "Clear filters"
+    },
+    "columns": {
+      "user": "User",
+      "option": "Option",
+      "amount": "Amount",
+      "provider": "Provider",
+      "status": "Status",
+      "createdAt": "Created"
+    },
+    "actions": {
+      "view": "Open"
+    },
+    "status": {
+      "pending": "Pending",
+      "completed": "Completed",
+      "failed": "Failed",
+      "cancelled": "Cancelled"
+    },
+    "provider": {
+      "zarinpal": "Zarinpal",
+      "tether": "Tether"
+    },
+    "currency": {
+      "toman": "Toman",
+      "usd": "USD / USDT"
+    },
+    "detail": {
+      "title": "Donation #{{id}}",
+      "back": "Back to transactions",
+      "loading": "Loading donation...",
+      "notFound": "Donation not found.",
+      "invalidId": "Invalid donation id.",
+      "summary": "Summary",
+      "payment": "Payment details",
+      "id": "Transaction ID",
+      "amount": "Amount",
+      "createdAt": "Created at",
+      "updatedAt": "Updated at",
+      "completedAt": "Completed at",
+      "reference": "Reference",
+      "gatewayUrl": "Gateway URL",
+      "metadata": "Metadata",
+      "raw": "Raw donation JSON"
+    },
+    "options": {
+      "title": "Donation options",
+      "subtitle": "Edit the inline buttons with localized titles shown in the bot.",
+      "titleFa": "Title (Persian)",
+      "titleEn": "Title (English)",
+      "titleAr": "Title (Arabic)",
+      "amountToman": "Price (toman)",
+      "amountUsd": "Price (USD)",
+      "sortOrder": "Sort order",
+      "active": "Active",
+      "add": "Add option",
+      "remove": "Remove",
+      "save": "Save options",
+      "saving": "Saving...",
+      "saved": "Donation options saved.",
+      "empty": "No donation options yet.",
+      "optionLabel": "Option {{index}}",
+      "validation": {
+        "title": "Enter a title in at least one language."
+      }
+    }
+  },
+  "settings": {
+    "tabs": {
+      "general": "General",
+      "channel": "Channel",
+      "donations": "Donations",
+      "rules": "Rules",
+      "messages": "Messages"
+    },
+    "autoSave": "Changes are saved automatically",
+    "title": "Bot configuration",
+    "fields": {
+      "backend": "Backend base URL",
+      "token": "Bot token",
+      "webhook": "Webhook URL",
+      "licenseTrackingTitle": "License link tracking",
+      "licenseTrackingHint": "UTM parameters are added to license redirects. Leave a field empty to skip adding it.",
+      "licenseUtmSource": "UTM source",
+      "licenseUtmSourceHint": "Added as utm_source when missing.",
+      "licenseUtmMedium": "UTM medium",
+      "licenseUtmMediumHint": "Added as utm_medium when missing.",
+      "channelJoinTitle": "Channel membership",
+      "channelJoinHint": "Require users to join a Telegram channel before using font recognition.",
+      "channelJoinEnabled": "Require channel membership",
+      "channelJoinAfter": "Require after recognition #",
+      "channelJoinAfterHint": "Example: 2 means required from the second recognition.",
+      "channelJoinChatId": "Channel username or ID",
+      "channelJoinChatIdHint": "Use @channelusername or numeric ID (e.g. -100...).",
+      "channelJoinUrl": "Channel join URL",
+      "channelJoinUrlHint": "Optional join link. If empty and a username is provided, a t.me link is used.",
+      "zarinpalMerchantId": "Zarinpal merchant ID",
+      "zarinpalCallbackOrigin": "Zarinpal callback origin (e.g. https://example.com)",
+      "zarinpalCallbackHint": "The path /api/donations/zarinpal/callback is added automatically.",
+      "tetherWallet": "USDT wallet address",
+      "tetherNetwork": "USDT network (e.g. TRON)",
+      "donationRate": "USD to Toman rate",
+      "donationRateHint": "Used to rank top donors across currencies.",
+      "donationFlowTitle": "Donation flow",
+      "donationFlowHint": "Configure the donation menu copy and which currencies show online payment buttons.",
+      "donationOnlineToman": "Enable online payment for Toman",
+      "donationOnlineUsd": "Enable online payment for USD / USDT",
+      "donationMenuTitle": "Donation menu title",
+      "donationTitleFa": "Donation title (Persian)",
+      "donationTitleEn": "Donation title (English)",
+      "donationTitleAr": "Donation title (Arabic)",
+      "donationDescriptionTomanTitle": "Toman description",
+      "donationDescriptionTomanFa": "Toman description (Persian)",
+      "donationDescriptionTomanEn": "Toman description (English)",
+      "donationDescriptionTomanAr": "Toman description (Arabic)",
+      "donationDescriptionUsdTitle": "USD / USDT description",
+      "donationDescriptionUsdFa": "USD / USDT description (Persian)",
+      "donationDescriptionUsdEn": "USD / USDT description (English)",
+      "donationDescriptionUsdAr": "USD / USDT description (Arabic)",
+      "feedbackRateLimitTitle": "Feedback rate limit",
+      "feedbackRateLimitHint": "Reduce rewards when too many feedbacks arrive in a short window.",
+      "feedbackRateLimitCount": "Max feedbacks per window",
+      "feedbackRateWindowSeconds": "Window (seconds)",
+      "feedbackRatePenaltyMin": "Reduced reward (min)",
+      "feedbackRatePenaltyMax": "Reduced reward (max)",
+      "rulesTitle": "User rules",
+      "rulesHint": "Rules shown before running recognition. Updating or forcing confirmation will re-prompt users.",
+      "rulesTextFa": "Rules content (Persian)",
+      "rulesTextEn": "Rules content (English)",
+      "rulesTextAr": "Rules content (Arabic)",
+      "rulesAcceptedTitle": "Post-acceptance tips",
+      "rulesAcceptedHint": "Message sent after the user accepts the rules (pinned).",
+      "rulesAcceptedMessageFa": "Acceptance message (Persian)",
+      "rulesAcceptedMessageEn": "Acceptance message (English)",
+      "rulesAcceptedMessageAr": "Acceptance message (Arabic)",
+      "rulesVersion": "Current rules version: {{version}}",
+      "rulesForceConfirm": "Require re-confirmation",
+      "ticketInProgressTitle": "Ticket in-progress notification",
+      "ticketInProgressHint": "Message sent when a ticket moves to in-progress. Leave empty to use the default text. Supports HTML and placeholders: {publicId} and {title}.",
+      "ticketInProgressMessageFa": "In-progress message (Persian)",
+      "ticketInProgressMessageEn": "In-progress message (English)",
+      "ticketInProgressMessageAr": "In-progress message (Arabic)",
+      "fontRequestTitle": "Font request ticket template",
+      "fontRequestHint": "Message used when a user taps “request font”. Supports placeholders: {fonts} and {count}. Leave empty to use the default text.",
+      "fontRequestMessageFa": "Font request message (Persian)",
+      "fontRequestMessageEn": "Font request message (English)",
+      "fontRequestMessageAr": "Font request message (Arabic)",
+      "helpMessageTitle": "Bot /help message",
+      "helpMessageHint": "Shown when a user sends /help in a private chat. Upload an image or video to include as media.",
+      "helpMessageFa": "Help message (Persian)",
+      "helpMessageEn": "Help message (English)",
+      "helpMessageAr": "Help message (Arabic)",
+      "helpMediaUpload": "Upload help media",
+      "helpMediaReplace": "Replace help media",
+      "helpMediaRemove": "Remove media",
+      "helpMediaUrl": "Help media URL",
+      "helpMediaUploading": "Uploading...",
+      "helpMediaType": "Media type: {{type}}",
+      "fontRecognitionSignatureTitle": "Recognition message signature",
+      "fontRecognitionSignatureHint": "Appended to recognition results. A line break is added after it.",
+      "fontRecognitionSignatureText": "Signature text",
+      "fontPreviewTitle": "Font preview sample text",
+      "fontPreviewHint": "Used when fetching previews from Fontractor during font sync.",
+      "fontPreviewSampleText": "Preview sample text",
+      "fontPreviewWatermark": "Preview watermark text",
+      "fontPreviewFooterText": "Preview footer text",
+      "fontPreviewFooterPrimaryColor": "Preview footer primary color",
+      "fontPreviewFooterSecondaryColor": "Preview footer secondary color",
+      "fontPreviewFooterColorHint": "Footer text is split by “|”. The first segment uses the primary color and the rest uses the secondary color.",
+      "ticketPlaceholderPublicId": "{publicId}",
+      "ticketPlaceholderTitle": "{title}",
+      "fontRequestPlaceholderFonts": "{fonts}",
+      "fontRequestPlaceholderCount": "{count}"
+    },
+    "save": "Save settings",
+    "saving": "Saving...",
+    "saved": "Settings saved.",
+    "donations": {
+      "title": "Donation options",
+      "subtitle": "Edit the inline buttons and prices shown inside the bot.",
+      "fields": {
+        "title": "Title",
+        "emoji": "Emoji",
+        "toman": "Price (toman)",
+        "usd": "Price (USD)"
+      },
+      "add": "Add option",
+      "save": "Save donation options",
+      "saving": "Saving...",
+      "saved": "Donation options saved.",
+      "empty": "No donation options yet."
+    }
+  },
+  "proxies": {
+    "title": "Proxy pool",
+    "add": "Add proxy",
+    "edit": "Edit proxy",
+    "delete": "Delete proxy",
+    "confirmDelete": "Remove this proxy?",
+    "confirmReset": "Reset stats for this proxy?",
+    "fields": {
+      "name": "Name",
+      "url": "Proxy URL",
+      "active": "Enabled"
+    },
+    "columns": {
+      "name": "Name",
+      "url": "Proxy",
+      "status": "Status",
+      "success": "Success",
+      "failure": "Failures",
+      "quality": "Quality",
+      "actions": "Actions"
+    },
+    "status": {
+      "enabled": "Enabled",
+      "disabled": "Disabled"
+    },
+    "actions": {
+      "edit": "Edit",
+      "delete": "Delete",
+      "quality": "Quality details",
+      "reset": "Reset stats"
+    },
+    "quality": {
+      "noData": "No data",
+      "dialogTitle": "Proxy quality",
+      "successRate": "Success rate",
+      "lastSuccess": "Last success",
+      "lastFailure": "Last failure",
+      "lastError": "Last error"
+    }
+  },
+  "roles": {
+    "title": "Roles",
+    "add": "New role",
+    "edit": "Edit role",
+    "delete": "Delete role",
+    "create": "Create",
+    "save": "Save",
+    "fields": {
+      "name": "Name",
+      "key": "Key",
+      "keyHint": "Stable identifier used for permissions checks (e.g., dashboard.view). Keep it unique and predictable.",
+      "description": "Description",
+      "permissions": "Permissions"
+    }
+  },
+  "devops": {
+    "title": "Devops",
+    "subtitle": "Backups and storage visibility for production.",
+    "health": {
+      "title": "System health",
+      "refresh": "Refresh",
+      "loading": "Checking system health...",
+      "empty": "No health data available yet.",
+      "status": "Overall status",
+      "checkedAt": "Checked at: {{value}}",
+      "backendUrl": "Backend URL: {{value}}",
+      "dependencies": "Dependency health",
+      "emptyDependencies": "No dependency checks available.",
+      "dependencyUnknown": "Unknown dependency",
+      "states": {
+        "ok": "Healthy",
+        "degraded": "Degraded",
+        "down": "Down",
+        "up": "Up",
+        "unknown": "Unknown"
+      }
+    },
+    "backup": {
+      "title": "Database backup",
+      "description": "Generate a snapshot and download it for safe keeping.",
+      "action": "Download backup",
+      "download": "Download backup",
+      "starting": "Starting backup...",
+      "progress": "Backup in progress...",
+      "ready": "Backup is ready. Download started.",
+      "failed": "Backup failed.",
+      "latestTitle": "Latest database backups",
+      "latestLoading": "Loading latest database backups...",
+      "latestEmpty": "No database backups yet."
+    },
+    "filesBackup": {
+      "title": "Important files backup",
+      "description": "Create a ZIP archive from uploads and .env, then download it.",
+      "action": "Download files backup",
+      "download": "Download archive",
+      "starting": "Starting files backup...",
+      "progress": "Files backup in progress...",
+      "ready": "Files backup is ready. Download started.",
+      "failed": "Files backup failed.",
+      "latestTitle": "Latest files backups",
+      "latestLoading": "Loading latest files backups...",
+      "latestEmpty": "No files backups yet."
+    },
+    "backupStates": {
+      "queued": "Queued",
+      "running": "Running",
+      "completed": "Completed",
+      "failed": "Failed"
+    },
+    "backupList": {
+      "size": "Size: {{value}}"
+    },
+    "maintenance": {
+      "title": "Backup maintenance",
+      "description": "Daily cleanup removes stale backup files and keeps recent backups available.",
+      "retentionLabel": "Retention days",
+      "retentionHint": "Backups older than this are removed by maintenance.",
+      "save": "Save",
+      "saving": "Saving...",
+      "running": "Maintenance is currently running...",
+      "loading": "Loading maintenance logs...",
+      "lastRunAt": "Last run: {{value}}",
+      "logsTitle": "Cleanup logs",
+      "emptyLogs": "No cleanup logs yet.",
+      "validation": "Retention days must be between 1 and 365.",
+      "states": {
+        "ok": "Success",
+        "error": "Error"
+      },
+      "logSummary": "Deleted {{deleted}} stale files (stale={{stale}}, scanned={{scanned}}, skipped active={{skipped}}, retention={{days}} days)."
+    },
+    "storage": {
+      "title": "Storage usage",
+      "refresh": "Refresh",
+      "loading": "Loading storage stats...",
+      "empty": "No storage data available yet.",
+      "total": "Total",
+      "updatedAt": "Updated at: {{value}}"
+    },
+    "slowQueries": {
+      "title": "Slow database queries",
+      "subtitle": "Inspect slow statements and view their execution plans.",
+      "listTitle": "Slow queries",
+      "refresh": "Refresh",
+      "loading": "Loading slow queries...",
+      "empty": "No slow queries found yet.",
+      "extensionDisabled": "pg_stat_statements is not enabled on this database.",
+      "updatedAt": "Updated at: {{value}}",
+      "showPlan": "Execution plan",
+      "planUnsupported": "No plan",
+      "planTitle": "Execution plan",
+      "planLoading": "Loading execution plan...",
+      "planGeneratedAt": "Generated at: {{value}}",
+      "columns": {
+        "query": "Query",
+        "calls": "Calls",
+        "averageTime": "Avg. time",
+        "totalTime": "Total time",
+        "actions": "Actions"
+      }
+    }
+  },
+  "permissions": {
+    "admin.all": "Full access",
+    "dashboard.view": "View dashboard",
+    "users.manage": "Manage users",
+    "roles.manage": "Manage roles",
+    "fonts.manage": "Manage fonts",
+    "fonts.link-stats": "View font link stats",
+    "fonts.sync": "Sync fonts",
+    "fonts.preview-sync": "Sync font previews",
+    "donations.manage": "Manage donations",
+    "tickets.manage": "Manage tickets",
+    "messages.manage": "Manage messages",
+    "proxies.manage": "Manage proxies",
+    "settings.manage": "Manage settings",
+    "audit.view": "View audit logs",
+    "activities.view": "View activities",
+    "groups.manage": "Manage groups",
+    "telegram-ads.manage": "Manage Telegram ads",
+    "devops.manage": "Manage devops",
+    "telegram.basic": "Telegram basic access",
+    "font-groups.delete": "Delete font groups",
+    "fonts.delete": "Delete fonts"
+  }
+}

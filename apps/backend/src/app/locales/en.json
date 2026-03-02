@@ -1,0 +1,10 @@
+{
+  "ticketDetailHeader": "Ticket #{id}",
+  "ticketInProgressNotice": "We have started triage and review. We will respond soon.",
+  "ticketReplyButton": "Reply",
+  "ticketViewButton": "View ticket",
+  "fontRequestDefaultMessage": "Requested fonts ({count}):\n{fonts}",
+  "previewTitle": "Uploaded image",
+  "regionTitle": "Region {index}",
+  "footerFonts": "Font"
+}

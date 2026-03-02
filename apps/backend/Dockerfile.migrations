@@ -1,0 +1,13 @@
+# syntax=docker/dockerfile:1.7-labs
+
+FROM node:20-alpine
+
+WORKDIR /app
+ENV NX_DAEMON=false
+
+COPY package*.json ./
+RUN npm ci
+
+COPY . .
+
+CMD ["npm", "run", "migration:run"]

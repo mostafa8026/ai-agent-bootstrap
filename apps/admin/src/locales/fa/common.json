@@ -1,0 +1,1586 @@
+{
+  "brand": "پنل مدیریت ایجنت",
+  "common": {
+    "actions": {
+      "cancel": "انصراف",
+      "confirm": "تأیید",
+      "readMore": "نمایش بیشتر",
+      "save": "ذخیره",
+      "showLess": "نمایش کمتر",
+      "working": "در حال ذخیره..."
+    },
+    "noResults": "نتیجه‌ای یافت نشد",
+    "loading": "در حال بارگذاری...",
+    "yes": "بله",
+    "no": "خیر"
+  },
+  "table": {
+    "rowsPerPage": "تعداد ردیف در هر صفحه:",
+    "paginationOf": "از {{total}}",
+    "paginationRange": "{{from}} تا {{to}}",
+    "rowSelected": "{{count}} ردیف انتخاب شد"
+  },
+  "actions": {
+    "theme": "تغییر حالت",
+    "language": "زبان",
+    "collapseMenu": "جمع کردن منو",
+    "expandMenu": "باز کردن منو"
+  },
+  "languages": {
+    "en": "انگلیسی",
+    "fa": "فارسی",
+    "ar": "عربی"
+  },
+  "auth": {
+    "title": "ورود به پنل",
+    "subtitle": "برای دسترسی به داشبورد اطلاعات ورود را وارد کنید.",
+    "username": "نام کاربری",
+    "password": "رمز عبور",
+    "login": "ورود",
+    "loginError": "ورود ناموفق بود. لطفاً نام کاربری و رمز عبور را بررسی کنید.",
+    "logout": "خروج",
+    "unknownUser": "عضو تیم",
+    "forbiddenTitle": "دسترسی غیرمجاز",
+    "forbiddenMessage": "شما اجازه مشاهده این بخش را ندارید."
+  },
+  "nav": {
+    "dashboard": "داشبورد",
+    "users": "کاربران",
+    "fonts": "فونت‌ها",
+    "fontsList": "همه فونت‌ها",
+    "fontSync": "همگام‌سازی فونت‌ها",
+    "fontGroups": "گروه‌های فونت",
+    "fontLinkStats": "آمار لینک فونت‌ها",
+    "audit": "گزارش ممیزی",
+    "requests": "درخواست‌ها",
+    "donations": "حمایت مالی",
+    "donationOptions": "گزینه‌های حمایت",
+    "donationTransactions": "تراکنش‌های حمایت",
+    "tickets": "تیکت‌ها",
+    "messages": "پیام‌ها",
+    "botGroups": "گروه‌های ربات",
+    "telegramAds": "تبلیغات تلگرام",
+    "telegramAdsClients": "کلاینت‌های شماره",
+    "telegramAdsGroups": "گروه‌ها",
+    "telegramAdsLogs": "لاگ تبلیغات",
+    "telegramAdsSettings": "تنظیمات تبلیغ",
+    "proxies": "استخر پراکسی",
+    "roles": "نقش‌ها",
+    "settings": "تنظیمات",
+    "devops": "Devops",
+    "devopsOverview": "نمای کلی",
+    "devopsSlowQueries": "کوئری‌های کند",
+    "userTrends": "روند کاربران",
+    "userActivity": "فعالیت کاربران"
+  },
+  "overview": {
+    "title": "مرور کلی",
+    "sections": {
+      "activity": "فعالیت",
+      "detection": "تشخیص",
+      "fonts": "فونت‌ها",
+      "support": "پشتیبانی",
+      "donations": "حمایت مالی"
+    },
+    "cards": {
+      "activeUsers": {
+        "label": "کاربران فعال",
+        "value": "۱٬۲۸۰",
+        "delta": "+۱۲٪"
+      },
+      "fontsLive": {
+        "label": "فونت‌های فعال",
+        "value": "—",
+        "delta": "تعداد فعلی"
+      },
+      "predictionAverage": {
+        "label": "میانگین پیش‌بینی",
+        "value": "—",
+        "delta": "میانگین کلی",
+        "samples": "از {{count}} تشخیص",
+        "low": "کمتر از {{value}}",
+        "more": "بیشتر از {{value}}",
+        "seconds": "ثانیه",
+        "minutes": "دقیقه"
+      },
+      "regionDetectionAverage": {
+        "label": "میانگین تشخیص ناحیه",
+        "value": "—",
+        "delta": "میانگین متحرک",
+        "samples": "از {{count}} تشخیص"
+      },
+      "feedbackAccuracy": {
+        "label": "دقت بازخورد",
+        "value": "—",
+        "valuePercent": "{{percent}}٪",
+        "delta": "هنوز بازخوردی ثبت نشده",
+        "samples": "از {{count}} بازخورد",
+        "correct": "درست {{percent}}٪",
+        "wrong": "اشتباه {{percent}}٪"
+      },
+      "regionPredictionAverage": {
+        "label": "میانگین پیش‌بینی ناحیه",
+        "value": "—",
+        "delta": "میانگین متحرک",
+        "samples": "از {{count}} ناحیه"
+      },
+      "requests": {
+        "label": "درخواست‌های تشخیص",
+        "value": "—",
+        "today": "امروز",
+        "delta": "+۰٪ نسبت به دیروز",
+        "vs": "نسبت به",
+        "yesterday": "دیروز"
+      },
+      "response": {
+        "label": "میانگین پاسخ",
+        "value": "—",
+        "delta": "بدون پاسخ",
+        "samples": "از {{count}} تیکت پاسخ‌داده‌شده",
+        "vs": "نسبت به",
+        "yesterday": "دیروز",
+        "today": "امروز"
+      },
+      "donationsToman": {
+        "label": "حمایت‌های مالی (تومان)",
+        "value": "—",
+        "today": "امروز",
+        "delta": "+۰٪ نسبت به دیروز",
+        "vs": "نسبت به",
+        "yesterday": "دیروز"
+      },
+      "fontDownloads": {
+        "label": "دانلود فونت",
+        "value": "—",
+        "today": "امروز",
+        "delta": "۰+٪ نسبت به دیروز",
+        "vs": "نسبت به",
+        "yesterday": "دیروز"
+      },
+      "fontLicenses": {
+        "label": "درخواست لایسنس",
+        "value": "—",
+        "today": "امروز",
+        "delta": "۰+٪ نسبت به دیروز",
+        "vs": "نسبت به",
+        "yesterday": "دیروز"
+      },
+      "donationsUsd": {
+        "label": "حمایت‌های مالی (دلار)",
+        "value": "—",
+        "today": "امروز",
+        "delta": "+۰٪ نسبت به دیروز",
+        "vs": "نسبت به",
+        "yesterday": "دیروز"
+      },
+      "usersTotal": {
+        "label": "کل کاربران",
+        "value": "—",
+        "today": "امروز",
+        "delta": "+۰٪ نسبت به دیروز",
+        "vs": "نسبت به",
+        "yesterday": "دیروز"
+      }
+    }
+  },
+  "usersTrends": {
+    "title": "ثبت‌نام کاربران",
+    "dailyRegistrations": "ثبت‌نام روزانه",
+    "empty": "داده‌ای برای نمایش ثبت‌نام وجود ندارد"
+  },
+  "usersActivity": {
+    "title": "فعالیت کاربران",
+    "details": "جزئیات",
+    "detailsTitle": "فعالیت شماره {{id}}",
+    "filters": {
+      "user": "شناسه کاربر",
+      "type": "نوع پیام",
+      "message": "شامل متن",
+      "from": "از تاریخ",
+      "to": "تا تاریخ",
+      "clear": "حذف فیلترها",
+      "all": "همه"
+    },
+    "columns": {
+      "name": "نام",
+      "user": "کاربر",
+      "type": "نوع",
+      "text": "پیام",
+      "feedback": "بازخورد",
+      "correctedFont": "فونت صحیح",
+      "topFonts": "فونت‌های برتر",
+      "previews": "پیش‌نمایش‌ها",
+      "createdAt": "زمان ثبت"
+    },
+    "types": {
+      "text": "متن",
+      "photo": "عکس",
+      "feedback": "بازخورد"
+    },
+    "feedback": {
+      "correct": "درست",
+      "wrong": "اشتباه"
+    },
+    "previewOriginal": "تصویر بارگذاری‌شده",
+    "openFont": "مشاهده جزئیات فونت",
+    "changeLog": {
+      "title": "گزارش تغییرات",
+      "actions": {
+        "feedback_created": "ثبت بازخورد",
+        "feedback_updated": "به‌روزرسانی بازخورد",
+        "unknown": "به‌روزرسانی"
+      }
+    }
+  },
+  "audit": {
+    "title": "گزارش ممیزی",
+    "systemActor": "سیستم",
+    "fontLabel": "فونت",
+    "unknownResource": "منبع نامشخص",
+    "filters": {
+      "user": "کاربر",
+      "resource": "منبع",
+      "fonts": "فونت‌ها",
+      "telegramAds": "تبلیغات تلگرام",
+      "action": "عملیات",
+      "changedField": "فیلد تغییر یافته",
+      "resourceId": "شناسه منبع",
+      "search": "جستجوی کاربر یا فونت",
+      "from": "از تاریخ",
+      "to": "تا تاریخ",
+      "all": "همه",
+      "clear": "حذف فیلترها"
+    },
+    "columns": {
+      "createdAt": "زمان",
+      "actor": "عامل",
+      "resource": "منبع",
+      "action": "عملیات",
+      "changed": "تغییرات"
+    },
+    "actions": {
+      "viewDetails": "مشاهده جزئیات",
+      "fontUpdate": "به‌روزرسانی فونت",
+      "fontBatchUpdate": "به‌روزرسانی گروهی",
+      "fontPreviewUpdate": "به‌روزرسانی پیش‌نمایش",
+      "fontGroupAssign": "انتساب به گروه",
+      "fontGroupRemove": "حذف از گروه",
+      "fontDelete": "حذف فونت",
+      "fontReplace": "جایگزینی فیلد",
+      "telegramAdAdvertisement": "تبلیغ تلگرام"
+    },
+    "fields": {
+      "isReviewed": "بررسی‌شده",
+      "name": "نام انگلیسی",
+      "farsiName": "نام فارسی",
+      "license": "مجوز",
+      "licenseUrl": "لینک مجوز",
+      "isFree": "رایگان",
+      "groupId": "شناسه گروه",
+      "previewPath": "مسیر پیش‌نمایش"
+    },
+    "detailsTitle": "جزئیات ممیزی",
+    "details": {
+      "action": "عملیات",
+      "actor": "عامل",
+      "resource": "منبع",
+      "timestamp": "زمان",
+      "before": "قبل",
+      "after": "بعد",
+      "meta": "متا"
+    }
+  },
+  "activity": "فعالیت‌ها",
+  "users": {
+    "title": "کاربران بات",
+    "filters": {
+      "search": "جستجو در نام، نام کاربری یا شناسه تلگرام",
+      "language": "زبان",
+      "clear": "حذف فیلترها",
+      "all": "همه زبان‌ها"
+    },
+    "columns": {
+      "id": "شناسه",
+      "name": "نام",
+      "username": "نام کاربری",
+      "language": "زبان",
+      "roles": "نقش‌ها",
+      "access": "دسترسی",
+      "authUsername": "نام کاربری ورود",
+      "createdAt": "تاریخ عضویت",
+      "lastSeen": "آخرین فعالیت",
+      "activity": "فعالیت",
+      "invited": "افراد دعوت‌شده"
+    },
+    "actions": {
+      "delete": "حذف",
+      "message": "پیام",
+      "access": "دسترسی",
+      "activities": "فعالیت‌های کاربر",
+      "tickets": "تیکت‌های کاربر",
+      "details": "جزئیات کاربر"
+    },
+    "types": {
+      "admin": "ادمین",
+      "regular": "کاربر عادی"
+    },
+    "access": {
+      "title": "تنظیم دسترسی",
+      "roles": "نقش‌ها",
+      "loadingRoles": "در حال بارگذاری نقش‌ها...",
+      "username": "نام کاربری ورود",
+      "password": "رمز عبور",
+      "passwordHint": "برای حفظ رمز فعلی خالی بگذارید (حداقل ۶ کاراکتر).",
+      "save": "ذخیره",
+      "cancel": "انصراف",
+      "success": "دسترسی کاربر به‌روزرسانی شد."
+    },
+    "details": {
+      "title": "جزئیات کاربر",
+      "profile": "پروفایل",
+      "stats": "آمار",
+      "telegramId": "شناسه تلگرام",
+      "firstName": "نام",
+      "lastName": "نام خانوادگی",
+      "donationCurrency": "واحد پولی",
+      "activities": "فعالیت‌ها",
+      "tickets": "تیکت‌ها",
+      "donations": "حمایت‌ها",
+      "invited": "افراد دعوت‌شده",
+      "invitedEmpty": "فعلاً کسی رو دعوت نکرده.",
+      "rulesAccepted": "پذیرش قوانین",
+      "rulesAcceptedVersion": "نسخه قوانین پذیرفته‌شده",
+      "rulesAcceptedAt": "زمان پذیرش قوانین",
+      "channelJoined": "عضویت در کانال",
+      "channelJoinedAt": "زمان عضویت در کانال",
+      "transactions": "تراکنش‌ها",
+      "invalidId": "شناسه کاربر نامعتبر است."
+    },
+    "deleteConfirm": {
+      "title": "حذف کاربر",
+      "body": "آیا از حذف این کاربر و تمام داده‌های مربوط به آن مطمئن هستید؟ این کار قابل بازگشت نیست.",
+      "cancel": "انصراف",
+      "confirm": "بله، حذف شود",
+      "success": "کاربر و داده‌های وابسته حذف شد."
+    },
+    "messageDialog": {
+      "titleSingle": "ارسال پیام به {{name}}",
+      "titleBroadcast": "پیام گروهی",
+      "recipientSingle": "ارسال برای {{name}} (کاربر #{{id}})",
+      "recipientBroadcast": "ارسال برای {{count}} کاربر فیلتر شده.",
+      "placeholder": "متن پیام (پشتیبانی از مارک‌داون)",
+      "inlineButtons": "دکمه‌های خطی",
+      "addButton": "افزودن دکمه",
+      "removeButton": "حذف",
+      "attachment": "افزودن فایل",
+      "pasteAttachment": "چسباندن",
+      "buttonLabel": "ارسال",
+      "broadcastTrigger": "پیام به کاربران فیلتر شده",
+      "successSingle": "پیام در صف ارسال قرار گرفت.",
+      "successBroadcast": "پیام برای {{count}} کاربر در صف قرار گرفت.",
+      "validation": "لطفاً متن پیام را بنویسید.",
+      "validationInlineButtonText": "متن دکمه خطی شماره {{index}} را وارد کنید.",
+      "validationInlineButtonUrl": "آدرس دکمه خطی شماره {{index}} را وارد کنید.",
+      "validationInlineButtonUrlInvalid": "آدرس دکمه خطی شماره {{index}} باید با http:// یا https:// شروع شود.",
+      "validationInlineButtonCallback": "کال‌بک دکمه خطی شماره {{index}} را وارد کنید.",
+      "validationInlineButtonCallbackLength": "کال‌بک دکمه خطی شماره {{index}} باید بین ۱ تا ۶۴ کاراکتر باشد.",
+      "cancel": "انصراف"
+    }
+  },
+  "fonts": {
+    "title": "کتابخانه فونت",
+    "description": "فونت‌های دیتاست را از فونتراکتور دریافت و در پایگاه ذخیره کنید.",
+    "syncPage": {
+      "title": "همگام‌سازی فونت‌ها",
+      "description": "اجرای همگام‌سازی و بازسازی پیش‌نمایش‌ها برای کتابخانه فونت."
+    },
+    "actions": {
+      "sync": "همگام‌سازی",
+      "retrySync": "همگام‌سازی مجدد",
+      "glyphSync": "همگام‌سازی گلیف‌ها",
+      "randomPreview": "متن تصادفی سه‌کلمه‌ای",
+      "deleteFlagged": "حذف نشان‌شده‌ها از فونتراکتور",
+      "pathsCleanup": "پاکسازی فایل‌های دیتاست",
+      "postProcess": "پردازش تکمیلی",
+      "regeneratePreviews": "بازسازی پیش‌نمایش‌ها",
+      "search": "جستجو",
+      "searchShort": "",
+      "markReviewed": "بررسی کردم",
+      "reviewed": "بررسی شده",
+      "flag": "نشان",
+      "flagged": "نشان‌شده",
+      "preview": "نمایش",
+      "updatePreview": "به‌روزرسانی پیش‌نمایش",
+      "details": "جزئیات",
+      "download": "دانلود",
+      "delete": "حذف"
+    },
+    "searchByFile": {
+      "button": "جستجو با فایل فونت",
+      "loading": "در حال محاسبه هش فونت...",
+      "error": "امکان محاسبه هش این فونت وجود ندارد.",
+      "unsupported": "این مرورگر از محاسبه هش پشتیبانی نمی‌کند."
+    },
+    "delete": {
+      "success": "{{count}} فونت با موفقیت حذف شد.",
+      "confirmBulk": "آیا از حذف {{count}} فونت انتخاب‌شده مطمئن هستید؟ این کار قابل بازگشت نیست.",
+      "confirmSingle": "آیا از حذف این فونت مطمئن هستید؟ این کار قابل بازگشت نیست.",
+      "error": "حذف فونت‌ها ناموفق بود."
+    },
+    "status": {
+      "idle": "آماده",
+      "running": "در حال دریافت",
+      "completed": "انجام شد",
+      "error": "خطا"
+    },
+    "sync": {
+      "progress": "پیشرفت همگام‌سازی",
+      "processed": "پردازش شده",
+      "new": "جدید",
+      "updated": "به‌روزرسانی شده",
+      "deleted": "حذف تکراری",
+      "summary": "پردازش {{processed}} فونت از {{total}} ({{created}} جدید، {{updated}} به‌روزرسانی، {{deleted}} حذف)",
+      "remaining": "باقی‌مانده",
+      "message": "جزئیات",
+      "error": "آخرین خطا",
+      "errorAt": "زمان خطا",
+      "failed": "همگام‌سازی فونت ناموفق بود",
+      "latestCreated": "آخرین فونت‌های جدید",
+      "latestUpdated": "آخرین فونت‌های به‌روزرسانی شده",
+      "latestDeleted": "آخرین فونت‌های حذف شده",
+      "latestEmpty": "هنوز فونتی ثبت نشده است.",
+      "latestUnknown": "فونت نامشخص"
+    },
+    "previews": {
+      "progress": "بازسازی پیش‌نمایش‌ها",
+      "processed": "پردازش شده",
+      "updated": "به‌روزرسانی شده",
+      "failed": "ناموفق",
+      "remaining": "باقی‌مانده",
+      "message": "جزئیات",
+      "error": "آخرین خطا",
+      "errorAt": "زمان خطا",
+      "summary": "پردازش {{processed}} فونت از {{total}} ({{updated}} به‌روزرسانی، {{failed}} ناموفق)",
+      "bulkTitle": "متن پیش‌نمایش نتایج جستجو",
+      "bulkLimit": "این جستجو {{count}} فونت دارد. برای به‌روزرسانی پیش‌نمایش‌ها، جستجو را به {{limit}} مورد یا کمتر محدود کنید.",
+      "bulkEmpty": "فونتی با جستجوی فعلی پیدا نشد.",
+      "regenerateRunning": "در حال بازسازی پیش‌نمایش‌ها...",
+      "regenerateSuccess": "پیش‌نمایش {{updated}} فونت از {{processed}} مورد بازسازی شد ({{failed}} ناموفق).",
+      "regenerateError": "بازسازی پیش‌نمایش‌ها ناموفق بود."
+    },
+    "postProcess": {
+      "progress": "پردازش تکمیلی",
+      "processed": "پردازش شده",
+      "updated": "به‌روزرسانی شده",
+      "deleted": "حذف شده",
+      "failed": "ناموفق",
+      "remaining": "باقی‌مانده",
+      "message": "جزئیات",
+      "error": "آخرین خطا",
+      "errorAt": "زمان خطا",
+      "summary": "پردازش {{processed}} فونت از {{total}} ({{updated}} به‌روزرسانی، {{deleted}} حذف، {{failed}} ناموفق)",
+      "running": "در حال پردازش تکمیلی...",
+      "failedMessage": "پردازش تکمیلی ناموفق بود."
+    },
+    "glyphSync": {
+      "progress": "همگام‌سازی پوشش گلیف‌ها",
+      "processed": "پردازش شده",
+      "found": "زیر ۶۰٪",
+      "flagged": "نشان‌شده",
+      "failed": "ناموفق",
+      "remaining": "باقی‌مانده",
+      "message": "جزئیات",
+      "error": "آخرین خطا",
+      "errorAt": "زمان خطا",
+      "summary": "پردازش {{processed}} فونت از {{total}} ({{found}} زیر حد، {{flagged}} نشان‌شده، {{failed}} ناموفق)",
+      "running": "در حال همگام‌سازی پوشش گلیف‌ها...",
+      "failedMessage": "همگام‌سازی گلیف‌ها ناموفق بود.",
+      "latestTitle": "آخرین فونت‌های با پوشش کم",
+      "latestEmpty": "هنوز فونتی با پوشش کم پیدا نشده است.",
+      "unknown": "فونت نامشخص"
+    },
+    "deleteFlagged": {
+      "title": "حذف فونت‌های نشان‌شده از فونتراکتور",
+      "confirm": "فقط فونت‌های نشان‌شده از فونتراکتور حذف می‌شوند (داده‌های پایگاه‌داده باقی می‌مانند). ادامه می‌دهید؟",
+      "confirmSecondary": "این کار در فونتراکتور قابل بازگشت نیست. همه فونت‌های نشان‌شده از فونتراکتور حذف شوند؟",
+      "confirmAction": "حذف از فونتراکتور",
+      "progress": "حذف نشان‌شده‌ها از فونتراکتور",
+      "processed": "پردازش شده",
+      "deleted": "حذف شده",
+      "failed": "ناموفق",
+      "remaining": "باقی‌مانده",
+      "message": "جزئیات",
+      "error": "آخرین خطا",
+      "abortMessage": "درخواست در حین اجرا لغو شد. جزئیات: {{message}}",
+      "errorAt": "زمان خطا",
+      "summary": "پردازش {{processed}} فونت از {{total}} ({{deleted}} حذف، {{failed}} ناموفق)",
+      "retrying": "تلاش دوباره تا {{seconds}}...",
+      "collecting": "در حال جمع‌آوری فونت‌های نشان‌شده...",
+      "running": "در حال حذف فونت‌های نشان‌شده از فونتراکتور...",
+      "failedMessage": "حذف فونت‌های نشان‌شده از فونتراکتور ناموفق بود."
+    },
+    "pathsCleanup": {
+      "title": "حذف فایل‌های زائد دیتاست",
+      "confirm": "فایل‌های دیتاستی که در پایگاه فونت‌ها نیستند حذف می‌شوند. ادامه می‌دهید؟",
+      "confirmSecondary": "این کار در فونتراکتور قابل بازگشت نیست. همه فایل‌های زائد دیتاست حذف شوند؟",
+      "confirmAction": "حذف فایل‌های زائد",
+      "progress": "پاکسازی دیتاست",
+      "processed": "پردازش شده",
+      "deleted": "حذف شده",
+      "kept": "نگه‌داری شده",
+      "missing": "یافت نشد",
+      "missingInStream": "فقط در پایگاه‌داده (خارج از دیتاست)",
+      "failed": "ناموفق",
+      "remaining": "باقی‌مانده",
+      "message": "جزئیات",
+      "error": "آخرین خطا",
+      "abortMessage": "درخواست در حین اجرا لغو شد. جزئیات: {{message}}",
+      "errorAt": "زمان خطا",
+      "summary": "پردازش {{processed}} مورد از {{total}} ({{deleted}} حذف، {{kept}} نگه‌داری، {{missing}} یافت نشد، {{missingInStream}} فقط در پایگاه‌داده، {{failed}} ناموفق)",
+      "retrying": "تلاش دوباره تا {{seconds}}...",
+      "latestDeleted": "آخرین حذف‌ها",
+      "latestKept": "آخرین نگه‌داری‌ها",
+      "latestMissingInStream": "آخرین موارد فقط در پایگاه‌داده",
+      "latestEmpty": "هنوز مسیری وجود ندارد.",
+      "dryRunLabel": "اجرای آزمایشی",
+      "dryRunBadge": "اجرای آزمایشی",
+      "running": "در حال پاکسازی فایل‌های دیتاست...",
+      "failedMessage": "پاکسازی دیتاست ناموفق بود."
+    },
+    "columns": {
+      "name": "نام انگلیسی",
+      "font": "فونت",
+      "family": "خانواده",
+      "farsiName": "نام فارسی",
+      "groupCandidate": "نماینده گروه",
+      "designer": "طراح",
+      "license": "لایسنس",
+      "licenseUrl": "لینک لایسنس",
+      "free": "رایگان",
+      "linkStats": "آمار لینک",
+      "file": "فایل",
+      "hash": "هش",
+      "language": "زبان",
+      "subfamily": "زیرخانواده",
+      "panose": "کد پانوز",
+      "preview": "پیش‌نمایش",
+      "reviewed": "بررسی شده",
+      "flagged": "نشان‌شده"
+    },
+    "filters": {
+      "withoutGroups": "بدون گروه",
+      "group": "گروه",
+      "groupSearchPlaceholder": "جستجوی گروه بر اساس نام...",
+      "exact": "جستجوی دقیق",
+      "reviewed": "بررسی",
+      "allReviewed": "همه",
+      "reviewedOnly": "بررسی شده",
+      "notReviewed": "بررسی نشده",
+      "flagged": "نشان",
+      "flaggedAll": "همه",
+      "flaggedOnly": "نشان‌دار",
+      "notFlagged": "بدون نشان"
+    },
+    "batch": {
+      "title": "ویرایش گروهی فونت‌ها",
+      "working": "در حال به‌روزرسانی...",
+      "success": "فونت‌ها با موفقیت به‌روزرسانی شدند.",
+      "error": "خطا در به‌روزرسانی فونت‌ها."
+    },
+    "labels": {
+      "trained": "آموزش‌دیده",
+      "groupCandidate": "نماینده"
+    },
+    "stats": {
+      "title": "آمار",
+      "more": "بیشتر",
+      "less": "کمتر",
+      "reviewed": "بررسی‌شده",
+      "groups": "گروه‌ها",
+      "withoutGroups": "بدون گروه",
+      "licensed": "دارای لایسنس",
+      "free": "رایگان",
+      "neither": "هیچ‌کدام"
+    },
+    "cached": "کل",
+    "unreviewed": "بررسی‌نشده",
+    "detail": {
+      "title": "جزئیات فونت",
+      "back": "بازگشت به فهرست فونت‌ها",
+      "editTitle": "ویرایش اطلاعات فونت",
+      "specs": "مشخصات",
+      "fullName": "نام کامل",
+      "licenseUrl": "آدرس لایسنس",
+      "path": "مسیر",
+      "createdAt": "ایجاد شده",
+      "updatedAt": "به‌روزرسانی شده",
+      "loading": "در حال بارگذاری فونت…",
+      "noPreview": "پیش‌نمایشی موجود نیست",
+      "previewText": "متن نمونه پیش‌نمایش",
+      "previewUpdating": "در حال به‌روزرسانی پیش‌نمایش…",
+      "glyphsTitle": "گلیف‌های پشتیبانی‌شده",
+      "glyphsAnalyze": "تحلیل گلیف‌ها",
+      "glyphsLoading": "در حال تحلیل گلیف‌ها…",
+      "glyphsHint": "برای مشاهده گلیف‌های پشتیبانی‌شده تحلیل را اجرا کنید.",
+      "glyphsCount": "{{count}} گلیف یافت شد",
+      "glyphsEmpty": "گلیفی یافت نشد.",
+      "openLicense": "مشاهده لایسنس",
+      "save": "ذخیره تغییرات",
+      "saving": "در حال ذخیره…",
+      "saved": "تغییرات ذخیره شد.",
+      "groupCandidate": "نماینده گروه",
+      "similar": "فونت‌های مشابه (بر اساس پانوزه)",
+      "similarEmpty": "فونت مشابهی یافت نشد."
+    },
+    "replace": {
+      "title": "تغییر گروهی نام فونت",
+      "nameTitle": "جایگزینی در نام انگلیسی",
+      "farsiTitle": "جایگزینی در نام فارسی",
+      "search": "جستجو برای",
+      "replaceWith": "جایگزین شود با",
+      "run": "انجام جایگزینی",
+      "working": "در حال اعمال…",
+      "updated": "{{count}} فونت به‌روزرسانی شد",
+      "hint": "مثلاً برای یکسان‌سازی نگارش نام‌ها (arial → Arial).",
+      "confirmTitle": "تأیید جایگزینی",
+      "confirmBody": "همه «{{search}}» با «{{replace}}» در {{field}} جایگزین شود؟",
+      "fieldName": "نام انگلیسی",
+      "fieldFarsiName": "نام فارسی",
+      "readMore": "نمایش بیشتر",
+      "showLess": "نمایش کمتر"
+    },
+    "grouping": {
+      "title": "اقدامات گروهی",
+      "selected": "{{count}} انتخاب شده",
+      "actions": {
+        "label": "اقدامات",
+        "group": "گروه‌بندی فونت‌های انتخاب‌شده",
+        "create": "ایجاد گروه جدید",
+        "move": "انتقال به گروه موجود",
+        "batchEdit": "ویرایش گروهی",
+        "next": "ادامه",
+        "back": "بازگشت",
+        "confirm": "تأیید تغییرات"
+      },
+      "newGroup": "گروه جدید",
+      "noGroup": "بدون گروه",
+      "errors": {
+        "apply": "اعمال تغییرات گروهی ناموفق بود."
+      },
+      "confirm": {
+        "createTitle": "تأیید ایجاد گروه جدید",
+        "moveTitle": "تأیید انتقال گروه",
+        "subtitle": "{{count}} فونت به‌روزرسانی می‌شوند.",
+        "oldGroup": "گروه قبلی",
+        "newGroup": "گروه جدید",
+        "remove": "حذف از لیست",
+        "addBack": "برگرداندن",
+        "removedTitle": "فونت‌های حذف‌شده ({{count}})",
+        "candidate": "نماینده",
+        "candidateLocked": "فونت نماینده باید در گروه بماند.",
+        "skipped": "{{count}} فونت از قبل در گروه مقصد هستند.",
+        "nothing": "هیچ فونتی به‌روزرسانی نمی‌شود."
+      },
+      "progress": {
+        "title": "در حال اعمال تغییرات گروهی",
+        "subtitle": "در حال به‌روزرسانی فونت‌های انتخاب‌شده.",
+        "creating": "در حال ایجاد گروه جدید…",
+        "moving": "در حال انتقال فونت‌ها به گروه مقصد…",
+        "cleanup": "در حال پاک‌سازی گروه‌های قبلی…"
+      },
+      "done": {
+        "title": "تغییرات گروهی اعمال شد",
+        "subtitle": "{{count}} فونت منتقل شد.",
+        "skipped": "{{count}} فونت از قبل در گروه مقصد بودند.",
+        "deleted": "{{count}} گروه خالی حذف شد.",
+        "created": "گروه جدید ایجاد شد و {{count}} فونت منتقل شد.",
+        "moved": "{{count}} فونت به گروه انتخاب‌شده منتقل شد.",
+        "reviewLabel": "فونت‌های منتقل‌شده را بررسی‌شده علامت بزن",
+        "reviewApplying": "در حال به‌روزرسانی وضعیت بررسی...",
+        "reviewError": "به‌روزرسانی وضعیت بررسی ناموفق بود."
+      },
+      "warnings": {
+        "mixedGroups": "فونت‌های انتخاب‌شده در چند گروه مختلف هستند. ابتدا فقط یک گروه را انتخاب کنید."
+      },
+      "updatedGroup": "{{count}} فونت در این گروه به‌روزرسانی شد.",
+      "success": "گروه ذخیره شد.",
+      "selection": {
+        "title": "انتخاب گروه فونت",
+        "search": "جستجوی گروه‌ها...",
+        "select": "انتخاب گروه"
+      }
+    },
+    "groupDialog": {
+      "title": "فونت‌های گروه",
+      "loading": "در حال دریافت گروه...",
+      "previewTitle": "متن پیش‌نمایش گروه",
+      "previewUpdate": "به‌روزرسانی همه پیش‌نمایش‌ها",
+      "previewUpdating": "در حال به‌روزرسانی پیش‌نمایش‌ها...",
+      "previewUpdated": "{{count}} پیش‌نمایش به‌روزرسانی شد.",
+      "previewFailed": "به‌روزرسانی {{count}} پیش‌نمایش ناموفق بود.",
+      "reviewUpdated": "وضعیت بررسی {{count}} فونت به‌روزرسانی شد.",
+      "reviewAll": "علامت بررسی همه فونت‌ها",
+      "reviewWorking": "در حال علامت‌گذاری بررسی...",
+      "reviewEmpty": "ابتدا فونتی به گروه اضافه کنید.",
+      "candidate": "نماینده",
+      "members": "سایر فونت‌ها",
+      "empty": "فونت دیگری در این گروه نیست."
+    }
+  },
+  "fontStats": {
+    "title": "آمار لینک فونت‌ها",
+    "downloads": "دانلودها",
+    "licenses": "انتقال به لایسنس",
+    "dailyTitle": "آمار روزانه",
+    "topFonts": "فونت‌های برتر",
+    "empty": "هنوز کلیکی ثبت نشده است.",
+    "unknown": "فونت ناشناس"
+  },
+  "fontGroups": {
+    "title": "گروه‌های فونت",
+    "subtitle": "فونت‌های هم‌ظاهر را زیر یک فونت نماینده جمع کنید.",
+    "loading": "در حال دریافت گروه‌ها…",
+    "empty": "هنوز گروهی ثبت نشده است.",
+    "actions": {
+      "add": "گروه جدید",
+      "batchEdit": "ویرایش گروهی",
+      "edit": "ویرایش",
+      "delete": "حذف",
+      "save": "ذخیره گروه",
+      "details": "جزئیات",
+      "removeFromGroup": "حذف از گروه",
+      "makeCandidate": "تبدیل به نماینده",
+      "preview": "پیش‌نمایش گروه",
+      "openFonts": "نمایش فونت‌ها",
+      "prev": "قبلی",
+      "go": "برو",
+      "next": "بعدی",
+      "loadMore": "نمایش موارد بیشتر",
+      "searchPlaceholder": "جستجو بر اساس نام گروه یا نماینده..."
+    },
+    "merge": {
+      "selected": "{{count}} انتخاب شده",
+      "actions": {
+        "start": "ادغام گروه‌ها",
+        "selectGroup": "انتخاب گروه {{name}} برای ادغام",
+        "next": "ادامه",
+        "back": "بازگشت",
+        "confirm": "ادغام",
+        "finish": "پایان"
+      },
+      "steps": {
+        "selectedTitle": "مرحله ۱: گروه‌های انتخاب‌شده",
+        "selectedSubtitle": "{{count}} گروه برای ادغام انتخاب شده‌اند.",
+        "survivorTitle": "مرحله ۲: انتخاب گروه باقی‌مانده",
+        "survivorSubtitle": "گروهی را انتخاب کنید که بعد از ادغام باقی بماند.",
+        "confirmTitle": "مرحله ۳: تأیید ادغام",
+        "confirmSubtitle": "{{count}} گروه در گروه باقی‌مانده ادغام می‌شوند.",
+        "applyingTitle": "در حال ادغام گروه‌ها",
+        "doneTitle": "ادغام انجام شد"
+      },
+      "labels": {
+        "oldGroup": "گروه قبلی",
+        "newGroup": "گروه باقی‌مانده",
+        "deleteNotice": "همه گروه‌های انتخاب‌شدهٔ دیگر پس از انتقال فونت‌ها حذف می‌شوند.",
+        "fontsWillMove": "{{count}} فونت یکتا در این ادغام لحاظ می‌شوند."
+      },
+      "errors": {
+        "minSelection": "حداقل ۲ گروه را برای ادغام انتخاب کنید.",
+        "survivorRequired": "گروه باقی‌مانده را انتخاب کنید.",
+        "noFonts": "در گروه‌های انتخاب‌شده فونتی پیدا نشد.",
+        "apply": "ادغام گروه‌ها ناموفق بود."
+      },
+      "progress": {
+        "subtitle": "در حال انتقال فونت‌ها به گروه باقی‌مانده و پاک‌سازی گروه‌های قدیمی..."
+      },
+      "done": {
+        "subtitle": "{{count}} گروه در یک گروه ادغام شدند.",
+        "moved": "{{count}} فونت منتقل شد.",
+        "skipped": "{{count}} فونت از قبل در گروه باقی‌مانده بودند.",
+        "deleted": "{{count}} گروه قدیمی حذف شد."
+      }
+    },
+    "dialog": {
+      "createTitle": "ایجاد گروه فونت",
+      "editTitle": "ویرایش گروه فونت"
+    },
+    "batchEdit": {
+      "title": "ویرایش گروهی فونت‌ها",
+      "description": "این فیلدها برای همه فونت‌های این گروه اعمال می‌شوند.",
+      "apply": "اعمال برای همه",
+      "success": "{{count}} فونت به‌روزرسانی شد."
+    },
+    "renamePrompt": {
+      "title": "تغییر نام گروه؟",
+      "message": "نام گروه «{{current}}» است. آن را به «{{next}}» تغییر می‌دهید؟",
+      "confirm": "تغییر نام",
+      "cancel": "حفظ نام فعلی"
+    },
+    "fields": {
+      "name": "نام گروه",
+      "candidate": "فونت نماینده",
+      "useCandidateForPreview": "استفاده از فونت نماینده برای تولید پیش‌نمایش",
+      "useCandidateForPreviewHint": "در صورت غیرفعال بودن، پیش‌نمایش با فونت دقیقِ تشخیص‌داده‌شده ساخته می‌شود اما نام‌ها همچنان نام نماینده گروه نمایش داده می‌شوند.",
+      "members": "اعضای گروه",
+      "membersHint": "فونت‌هایی که باید مشابه دیده شوند را انتخاب کنید.",
+      "addMembersFirst": "ابتدا اعضا را اضافه کنید"
+    },
+    "labels": {
+      "candidate": "نماینده",
+      "members": "اعضا",
+      "exactPreview": "پیش‌نمایش دقیق",
+      "count": "{{count}} فونت",
+      "page": "صفحه {{page}} از {{total}}",
+      "pageInput": "صفحه",
+      "more": "+{{count}} بیشتر",
+      "searchCount": "نتایج: {{count}} گروه",
+      "noCandidate": "نماینده‌ای انتخاب نشده است.",
+      "unknown": "فونت نامشخص",
+      "groupFallback": "گروه شماره {{id}}"
+    },
+    "validation": {
+      "candidate": "یک فونت نماینده انتخاب کنید."
+    }
+  },
+  "requests": {},
+  "tickets": {
+    "title": "تیکت‌های پشتیبانی",
+    "columns": {
+      "id": "شناسه",
+      "user": "کاربر",
+      "state": "وضعیت",
+      "updated": "به‌روزرسانی",
+      "responseTime": "زمان پاسخ"
+    },
+    "filters": {
+      "search": "جستجو در پیام‌ها",
+      "user": "کاربر",
+      "includeClosed": "نمایش تیکت‌های بسته",
+      "clear": "پاک کردن فیلتر"
+    },
+    "state": {
+      "open": "در انتظار پاسخ",
+      "inProgress": "در حال بررسی",
+      "answered": "پاسخ داده شد",
+      "answeredBack": "پاسخ کاربر",
+      "closed": "بسته شده"
+    },
+    "actions": {
+      "view": "باز کردن"
+    }
+  },
+  "ticketDetail": {
+    "title": "تیکت شماره {{id}}",
+    "back": "بازگشت به تیکت‌ها",
+    "loading": "در حال دریافت تیکت...",
+    "notFound": "تیکت یافت نشد.",
+    "state": {
+      "open": "در انتظار پاسخ",
+      "inProgress": "در حال بررسی",
+      "answered": "پاسخ داده شد",
+      "answeredBack": "پاسخ کاربر",
+      "closed": "بسته شده"
+    },
+    "stateUpdated": "تیکت به‌روزرسانی شد.",
+    "markAnswered": "علامت پاسخ داده شد",
+    "markInProgress": "علامت در حال بررسی",
+    "close": "بستن تیکت",
+    "updated": "به‌روزرسانی {{date}}",
+    "empty": "هنوز پیامی ثبت نشده است.",
+    "admin": "ادمین",
+    "user": "کاربر",
+    "attachment": "پیوست",
+    "pasteAttachment": "چسباندن",
+    "respond": "پاسخ به کاربر",
+    "message": "متن پیام (پشتیبانی از HTML)",
+    "buttonText": "متن دکمه",
+    "buttonUrl": "آدرس دکمه",
+    "buttonCallback": "کال‌بک دکمه",
+    "buttonCallbackPlaceholder": "مثلاً menu:detect یا menu:tickets",
+    "buttonType": "نوع دکمه",
+    "buttonTypeUrl": "باز کردن لینک",
+    "buttonTypeCallback": "ارسال کال‌بک",
+    "send": "ارسال پاسخ",
+    "sent": "پاسخ در صف ارسال قرار گرفت.",
+    "validation": "متن پیام را وارد کنید.",
+    "validationInlineButtonText": "متن دکمه خطی شماره {{index}} را وارد کنید.",
+    "validationInlineButtonUrl": "آدرس دکمه خطی شماره {{index}} را وارد کنید.",
+    "validationInlineButtonUrlInvalid": "آدرس دکمه خطی شماره {{index}} باید با http:// یا https:// شروع شود.",
+    "validationInlineButtonCallback": "کال‌بک دکمه خطی شماره {{index}} را وارد کنید.",
+    "validationInlineButtonCallbackLength": "کال‌بک دکمه خطی شماره {{index}} باید بین ۱ تا ۶۴ کاراکتر باشد.",
+    "addReply": "دکمه پاسخ",
+    "addAttachment": "افزودن پیوست",
+    "markdownHint": "مارک‌داون پشتیبانی می‌شود: **بولد**، *ایتالیک*، `کد`، [لینک](https://example.com)",
+    "sample": "نمونه",
+    "linkText": "لینک",
+    "updatedAt": "به‌روزرسانی",
+    "notAllowed": "امکان ویرایش وجود ندارد.",
+    "callbackPresets": {
+      "menuDetect": "رفتن به منوی تشخیص فونت",
+      "menuDonate": "رفتن به منوی حمایت مالی",
+      "menuTickets": "رفتن به منوی پشتیبانی",
+      "menuSettings": "رفتن به تنظیمات",
+      "menuBack": "بازگشت به منوی اصلی"
+    }
+  },
+  "messages": {
+    "title": "صف ارسال پیام",
+    "actions": {
+      "view": "مشاهده",
+      "back": "بازگشت به پیام‌ها"
+    },
+    "filters": {
+      "all": "همه",
+      "ticket": "شناسه تیکت",
+      "user": "شناسه کاربر"
+    },
+    "columns": {
+      "ticket": "تیکت",
+      "target": "گیرنده",
+      "username": "نام کاربری",
+      "state": "وضعیت",
+      "error": "خطا",
+      "created": "ایجاد شده",
+      "updated": "به‌روزرسانی",
+      "actions": "اقدامات"
+    },
+    "state": {
+      "init": "آغاز",
+      "ready": "آماده",
+      "in_progress": "در حال ارسال",
+      "sent": "ارسال شد",
+      "error": "خطا"
+    },
+    "detail": {
+      "title": "پیام #{{id}}",
+      "invalidId": "شناسه پیام معتبر نیست.",
+      "loading": "در حال بارگذاری پیام...",
+      "notFound": "پیام پیدا نشد.",
+      "delivery": "ارسال",
+      "recipient": "گیرنده",
+      "payload": "محتوا",
+      "chatId": "شناسه چت",
+      "ticketMessageId": "شناسه پیام تیکت",
+      "sentAt": "زمان ارسال",
+      "telegramMessageId": "شناسه پیام تلگرام",
+      "parseMode": "حالت پارس",
+      "attachment": "پیوست",
+      "messageText": "متن پیام",
+      "inlineKeyboard": "داده صفحه‌کلید خطی",
+      "raw": "JSON خام پیام"
+    }
+  },
+  "botGroups": {
+    "title": "گروه‌های ربات",
+    "filters": {
+      "search": "جستجو با عنوان یا شناسه گروه",
+      "type": "نوع",
+      "status": "وضعیت",
+      "all": "همه"
+    },
+    "columns": {
+      "title": "گروه",
+      "chatId": "شناسه چت",
+      "type": "نوع",
+      "status": "وضعیت",
+      "recognition": "تشخیص فونت",
+      "language": "زبان",
+      "created": "ایجاد شده",
+      "updated": "به‌روزرسانی"
+    },
+    "recognition": {
+      "enabled": "فعال",
+      "disabled": "غیرفعال"
+    },
+    "type": {
+      "general": "عمومی",
+      "admin": "ادمین"
+    },
+    "status": {
+      "active": "فعال",
+      "pending_auth": "در انتظار تایید",
+      "removed": "حذف شده"
+    }
+  },
+  "telegramAds": {
+    "clients": {
+      "title": "کلاینت‌های شماره",
+      "deleteConfirm": "این کلاینت شماره حذف شود؟ نشست ذخیره‌شده و اتصال گروه‌ها هم حذف می‌شود.",
+      "form": {
+        "label": "عنوان",
+        "phoneNumber": "شماره تلفن",
+        "add": "افزودن کلاینت"
+      },
+      "columns": {
+        "phone": "شماره",
+        "status": "وضعیت",
+        "account": "اکانت تلگرام",
+        "groups": "گروه‌ها",
+        "lastLoginAt": "آخرین ورود",
+        "lastUsedAt": "آخرین استفاده",
+        "actions": "عملیات"
+      },
+      "status": {
+        "logged_out": "خارج شده",
+        "pending_code": "منتظر کد",
+        "pending_password": "منتظر گذرواژه دومرحله‌ای",
+        "logged_in": "وارد شده"
+      },
+      "actions": {
+        "startLogin": "شروع ورود",
+        "logout": "خروج",
+        "delete": "حذف"
+      },
+      "loginDialog": {
+        "title": "جریان ورود شماره",
+        "codeHint": "تلگرام برای {{phone}} کد ورود فرستاده. کد را وارد کنید.",
+        "passwordHint": "برای این اکانت تایید دومرحله‌ای فعال است. رمز عبور را وارد کنید.",
+        "code": "کد ورود",
+        "password": "رمز عبور",
+        "submitCode": "ارسال کد",
+        "submitPassword": "ارسال رمز عبور"
+      }
+    },
+    "groups": {
+      "title": "گروه‌های تبلیغاتی",
+      "deleteConfirm": "این گروه و اتصالش به کلاینت‌های شماره حذف شود؟",
+      "clientNotLoggedIn": "وارد نشده",
+      "moreClients": "+{{count}} مورد دیگر",
+      "columns": {
+        "group": "گروه",
+        "language": "زبان",
+        "active": "فعال",
+        "clients": "کلاینت‌های شماره",
+        "senderPhoneClient": "کلاینت‌های ارسال‌کننده",
+        "updatedAt": "به‌روزرسانی",
+        "actions": "عملیات"
+      },
+      "actions": {
+        "add": "افزودن گروه",
+        "edit": "ویرایش",
+        "delete": "حذف",
+        "viewTargets": "مشاهده کاربران هدف"
+      },
+      "dialog": {
+        "addTitle": "افزودن گروه",
+        "editTitle": "ویرایش گروه"
+      },
+      "form": {
+        "chatId": "شناسه گروه تلگرام",
+        "title": "عنوان",
+        "language": "زبان گروه",
+        "clients": "کلاینت‌های مشترک گروه",
+        "senderPhoneClient": "کلاینت‌های ارسال‌کننده",
+        "active": "فعال"
+      }
+    },
+    "groupDetail": {
+      "title": "کاربران هدف‌گذاری‌شده",
+      "back": "بازگشت به گروه‌ها",
+      "invalidId": "شناسه گروه نامعتبر است.",
+      "removeConfirm": "کاربر {{userId}} از کاربران هدف حذف شود؟ در جریان‌های بعدی دوباره می‌تواند تبلیغ دریافت کند.",
+      "subtitle": "کاربرانی که از گروه {{group}} ({{chatId}}) پیام تبلیغ دریافت کرده‌اند.",
+      "subtitleLoading": "در حال بارگذاری اطلاعات گروه...",
+      "actions": {
+        "remove": "حذف از کاربران هدف"
+      },
+      "labels": {
+        "language": "زبان",
+        "active": "فعال",
+        "total": "مجموع: {{count}} کاربر"
+      },
+      "filters": {
+        "phoneClient": "کلاینت شماره",
+        "query": "جستجو با شناسه کاربر تلگرام",
+        "from": "از تاریخ",
+        "to": "تا تاریخ",
+        "all": "همه"
+      },
+      "columns": {
+        "createdAt": "زمان اولین تبلیغ",
+        "telegramUserId": "کاربر تلگرام",
+        "phoneClient": "کلاینت شماره"
+      }
+    },
+    "logs": {
+      "title": "لاگ تبلیغات",
+      "filters": {
+        "phoneClient": "کلاینت شماره",
+        "group": "گروه",
+        "status": "وضعیت",
+        "query": "جستجو",
+        "from": "از تاریخ",
+        "to": "تا تاریخ",
+        "all": "همه"
+      },
+      "columns": {
+        "photo": "تصویر",
+        "lastEventAt": "آخرین رویداد",
+        "status": "وضعیت",
+        "flow": "جریان",
+        "stepCountValue": "{{count}} مرحله",
+        "group": "گروه",
+        "phoneClient": "کلاینت شماره",
+        "targetUser": "کاربر هدف",
+        "latestMessage": "آخرین پیام",
+        "level": "سطح",
+        "action": "عملیات",
+        "createdAt": "زمان",
+        "message": "پیام"
+      },
+      "level": {
+        "info": "اطلاعات",
+        "success": "موفق",
+        "warning": "هشدار",
+        "error": "خطا"
+      },
+      "status": {
+        "completed": "تکمیل‌شده",
+        "failed": "ناموفق",
+        "skipped": "رد شده",
+        "in_progress": "در حال اجرا"
+      },
+      "actions": {
+        "openFlow": "مشاهده جزئیات جریان"
+      },
+      "lightboxTitle": "پیش‌نمایش رسانه مبدا"
+    },
+    "settings": {
+      "title": "پیام‌های تبلیغ",
+      "subtitle": "سه پیام تبلیغاتی ارسالی به کاربر را به تفکیک زبان تنظیم کنید.",
+      "saved": "تنظیمات با موفقیت ذخیره شد.",
+      "fields": {
+        "greeting": "پیام خوش‌آمد",
+        "resultIntro": "پیام معرفی نتیجه",
+        "promo": "پیام تبلیغی"
+      }
+    },
+    "logFlowDetail": {
+      "title": "جزئیات جریان تبلیغ",
+      "back": "بازگشت به لاگ‌ها",
+      "invalidId": "شناسه جریان نامعتبر است.",
+      "subtitle": "همه لاگ‌های مرتبط با جریان {{flowId}}.",
+      "subtitleLoading": "در حال بارگذاری جزئیات جریان...",
+      "photoTitle": "رسانه مبدا",
+      "openMedia": "باز کردن رسانه",
+      "detailDialogTitle": "جزئیات مرحله",
+      "actions": {
+        "openDetails": "مشاهده جزئیات",
+        "copyLogs": "کپی لاگ‌ها"
+      },
+      "copy": {
+        "success": "{{count}} لاگ به‌همراه payload کپی شد.",
+        "failed": "کپی لاگ‌ها انجام نشد. دسترسی کلیپ‌بورد را بررسی کرده و دوباره تلاش کنید."
+      },
+      "labels": {
+        "steps": "{{count}} مرحله",
+        "target": "کاربر هدف: {{target}}",
+        "groupValue": "گروه: {{group}}",
+        "clientValue": "کلاینت شماره: {{client}}",
+        "startedAtValue": "شروع: {{value}}",
+        "lastEventAtValue": "آخرین رویداد: {{value}}"
+      },
+      "columns": {
+        "createdAt": "زمان",
+        "level": "سطح",
+        "action": "عملیات",
+        "message": "پیام"
+      }
+    }
+  },
+  "donations": {
+    "title": "حمایت مالی",
+    "transactionsTitle": "تراکنش‌ها",
+    "transactionsSubtitle": "تراکنش‌های حمایت را فیلتر و بررسی کنید.",
+    "leaderboardTitle": "حامیان برتر",
+    "refresh": "به‌روزرسانی",
+    "loading": "در حال بارگذاری...",
+    "noData": "هنوز حمایتی ثبت نشده است.",
+    "filters": {
+      "user": "کاربر",
+      "status": "وضعیت",
+      "currency": "ارز",
+      "from": "از تاریخ",
+      "to": "تا تاریخ",
+      "min": "حداقل مبلغ",
+      "max": "حداکثر مبلغ",
+      "all": "همه",
+      "clear": "پاک کردن فیلترها"
+    },
+    "columns": {
+      "user": "کاربر",
+      "option": "آیتم",
+      "amount": "مبلغ",
+      "provider": "درگاه",
+      "status": "وضعیت",
+      "createdAt": "تاریخ"
+    },
+    "actions": {
+      "view": "مشاهده"
+    },
+    "status": {
+      "pending": "در انتظار",
+      "completed": "تکمیل‌شده",
+      "failed": "ناموفق",
+      "cancelled": "لغوشده"
+    },
+    "provider": {
+      "zarinpal": "زرین‌پال",
+      "tether": "تتر"
+    },
+    "currency": {
+      "toman": "تومان",
+      "usd": "دلار / تتر"
+    },
+    "detail": {
+      "title": "حمایت شماره {{id}}",
+      "back": "بازگشت به تراکنش‌ها",
+      "loading": "در حال بارگذاری حمایت...",
+      "notFound": "حمایت پیدا نشد.",
+      "invalidId": "شناسه حمایت نامعتبر است.",
+      "summary": "خلاصه",
+      "payment": "جزئیات پرداخت",
+      "id": "شناسه تراکنش",
+      "amount": "مبلغ",
+      "createdAt": "زمان ایجاد",
+      "updatedAt": "زمان به‌روزرسانی",
+      "completedAt": "زمان تکمیل",
+      "reference": "مرجع",
+      "gatewayUrl": "لینک درگاه",
+      "metadata": "متادیتا",
+      "raw": "JSON خام حمایت"
+    },
+    "options": {
+      "title": "گزینه‌های حمایت",
+      "subtitle": "عنوان و قیمت دکمه‌های ربات را برای هر زبان تنظیم کنید.",
+      "titleFa": "عنوان (فارسی)",
+      "titleEn": "عنوان (انگلیسی)",
+      "titleAr": "عنوان (عربی)",
+      "amountToman": "قیمت (تومان)",
+      "amountUsd": "قیمت (دلار)",
+      "sortOrder": "ترتیب نمایش",
+      "active": "فعال",
+      "add": "افزودن گزینه",
+      "remove": "حذف",
+      "save": "ذخیره گزینه‌ها",
+      "saving": "در حال ذخیره...",
+      "saved": "گزینه‌های حمایت ذخیره شد.",
+      "empty": "گزینه‌ای موجود نیست.",
+      "optionLabel": "گزینه {{index}}",
+      "validation": {
+        "title": "حداقل یک عنوان برای گزینه وارد کنید."
+      }
+    }
+  },
+  "settings": {
+    "tabs": {
+      "general": "عمومی",
+      "channel": "کانال",
+      "donations": "حمایت مالی",
+      "rules": "قوانین",
+      "messages": "پیام‌ها"
+    },
+    "autoSave": "تغییرات به صورت خودکار ذخیره می‌شود",
+    "title": "تنظیمات بات",
+    "fields": {
+      "backend": "آدرس API بک‌اند",
+      "token": "توکن بات",
+      "webhook": "آدرس وبهوک",
+      "licenseTrackingTitle": "ردیابی لینک لایسنس",
+      "licenseTrackingHint": "پارامترهای UTM به ریدایرکت لایسنس اضافه می‌شوند. اگر نمی‌خواهید اضافه شود، خالی بگذارید.",
+      "licenseUtmSource": "UTM source",
+      "licenseUtmSourceHint": "اگر موجود نباشد به عنوان utm_source اضافه می‌شود.",
+      "licenseUtmMedium": "UTM medium",
+      "licenseUtmMediumHint": "اگر موجود نباشد به عنوان utm_medium اضافه می‌شود.",
+      "channelJoinTitle": "عضویت در کانال",
+      "channelJoinHint": "قبل از تشخیص فونت، کاربر باید عضو کانال تلگرام شود.",
+      "channelJoinEnabled": "الزام عضویت در کانال",
+      "channelJoinAfter": "الزام از تشخیص شماره",
+      "channelJoinAfterHint": "مثال: عدد ۲ یعنی الزام از تشخیص دوم.",
+      "channelJoinChatId": "نام کاربری یا شناسه کانال",
+      "channelJoinChatIdHint": "از @channelusername یا شناسه عددی (مثل ‎-100...) استفاده کنید.",
+      "channelJoinUrl": "لینک عضویت در کانال",
+      "channelJoinUrlHint": "اختیاری است. اگر خالی باشد و نام کاربری داده شود، لینک t.me ساخته می‌شود.",
+      "zarinpalMerchantId": "مرچنت آی‌دی زرین‌پال",
+      "zarinpalCallbackOrigin": "آدرس اصلی بازگشت زرین‌پال (مثلاً https://example.com)",
+      "zarinpalCallbackHint": "مسیر /api/donations/zarinpal/callback به صورت خودکار اضافه می‌شود.",
+      "tetherWallet": "آدرس کیف پول تتر",
+      "tetherNetwork": "شبکه تتر (مثلاً TRON)",
+      "donationRate": "نرخ دلار به تومان",
+      "donationRateHint": "برای رتبه‌بندی حامیان در ارزهای مختلف استفاده می‌شود.",
+      "donationFlowTitle": "جریان حمایت مالی",
+      "donationFlowHint": "متن منوی حمایت و نمایش دکمه‌های پرداخت آنلاین برای هر ارز را تنظیم کنید.",
+      "donationOnlineToman": "پرداخت آنلاین برای تومان",
+      "donationOnlineUsd": "پرداخت آنلاین برای دلار / تتر",
+      "donationMenuTitle": "عنوان منوی حمایت",
+      "donationTitleFa": "عنوان حمایت (فارسی)",
+      "donationTitleEn": "عنوان حمایت (انگلیسی)",
+      "donationTitleAr": "عنوان حمایت (عربی)",
+      "donationDescriptionTomanTitle": "توضیحات تومان",
+      "donationDescriptionTomanFa": "توضیحات تومان (فارسی)",
+      "donationDescriptionTomanEn": "توضیحات تومان (انگلیسی)",
+      "donationDescriptionTomanAr": "توضیحات تومان (عربی)",
+      "donationDescriptionUsdTitle": "توضیحات دلار / تتر",
+      "donationDescriptionUsdFa": "توضیحات دلار / تتر (فارسی)",
+      "donationDescriptionUsdEn": "توضیحات دلار / تتر (انگلیسی)",
+      "donationDescriptionUsdAr": "توضیحات دلار / تتر (عربی)",
+      "feedbackRateLimitTitle": "محدودیت سرعت بازخورد",
+      "feedbackRateLimitHint": "اگر در یک بازه کوتاه بازخورد زیادی بفرستند، پاداش کمتر می‌شود.",
+      "feedbackRateLimitCount": "حداکثر بازخورد در هر بازه",
+      "feedbackRateWindowSeconds": "طول بازه (ثانیه)",
+      "feedbackRatePenaltyMin": "پاداش کاهش‌یافته (حداقل)",
+      "feedbackRatePenaltyMax": "پاداش کاهش‌یافته (حداکثر)",
+      "rulesTitle": "قوانین استفاده",
+      "rulesHint": "قوانینی که قبل از تشخیص به کاربر نمایش داده می‌شود. تغییر یا درخواست تایید مجدد باعث نمایش دوباره می‌شود.",
+      "rulesTextFa": "متن قوانین (فارسی)",
+      "rulesTextEn": "متن قوانین (انگلیسی)",
+      "rulesTextAr": "متن قوانین (عربی)",
+      "rulesAcceptedTitle": "نکات بعد از تایید قوانین",
+      "rulesAcceptedHint": "پیامی که بعد از تایید قوانین ارسال و پین می‌شود.",
+      "rulesAcceptedMessageFa": "متن تایید قوانین (فارسی)",
+      "rulesAcceptedMessageEn": "متن تایید قوانین (انگلیسی)",
+      "rulesAcceptedMessageAr": "متن تایید قوانین (عربی)",
+      "rulesVersion": "نسخه فعلی قوانین: {{version}}",
+      "rulesForceConfirm": "درخواست تایید دوباره قوانین",
+      "ticketInProgressTitle": "پیام آغاز رسیدگی به تیکت",
+      "ticketInProgressHint": "متن ارسال‌شده وقتی تیکت وارد وضعیت درحال‌رسیدگی می‌شود. در صورت خالی بودن، متن پیش‌فرض ارسال می‌شود. از HTML و جایگزین‌های {publicId} و {title} پشتیبانی می‌کند.",
+      "ticketInProgressMessageFa": "متن فارسی پیام درحال رسیدگی",
+      "ticketInProgressMessageEn": "متن انگلیسی پیام درحال رسیدگی",
+      "ticketInProgressMessageAr": "متن عربی پیام درحال رسیدگی",
+      "fontRequestTitle": "قالب تیکت درخواست فونت",
+      "fontRequestHint": "متن پیام هنگام ثبت درخواست فونت. از جایگزین‌های {fonts} و {count} پشتیبانی می‌کند. در صورت خالی بودن، متن پیش‌فرض استفاده می‌شود.",
+      "fontRequestMessageFa": "متن فارسی درخواست فونت",
+      "fontRequestMessageEn": "متن انگلیسی درخواست فونت",
+      "fontRequestMessageAr": "متن عربی درخواست فونت",
+      "helpMessageTitle": "پیام راهنمای /help",
+      "helpMessageHint": "وقتی کاربر در چت خصوصی /help می‌فرستد نمایش داده می‌شود. می‌توانید تصویر یا ویدیو هم آپلود کنید.",
+      "helpMessageFa": "متن فارسی راهنما",
+      "helpMessageEn": "متن انگلیسی راهنما",
+      "helpMessageAr": "متن عربی راهنما",
+      "helpMediaUpload": "آپلود رسانه راهنما",
+      "helpMediaReplace": "تعویض رسانه راهنما",
+      "helpMediaRemove": "حذف رسانه",
+      "helpMediaUrl": "آدرس رسانه راهنما",
+      "helpMediaUploading": "در حال آپلود...",
+      "helpMediaType": "نوع رسانه: {{type}}",
+      "fontRecognitionSignatureTitle": "امضای پیام تشخیص فونت",
+      "fontRecognitionSignatureHint": "به انتهای نتیجه تشخیص اضافه می‌شود. بعد از آن یک خط جدید قرار می‌گیرد.",
+      "fontRecognitionSignatureText": "متن امضا",
+      "fontPreviewTitle": "متن نمونه پیش‌نمایش فونت",
+      "fontPreviewHint": "هنگام دریافت پیش‌نمایش از فونتراکتور در همگام‌سازی فونت‌ها استفاده می‌شود.",
+      "fontPreviewSampleText": "متن نمونه پیش‌نمایش",
+      "fontPreviewWatermark": "متن واترمارک پیش‌نمایش",
+      "fontPreviewFooterText": "متن فوتر پیش‌نمایش",
+      "fontPreviewFooterPrimaryColor": "رنگ بخش اول فوتر پیش‌نمایش",
+      "fontPreviewFooterSecondaryColor": "رنگ بخش‌های بعدی فوتر پیش‌نمایش",
+      "fontPreviewFooterColorHint": "متن فوتر با علامت | بخش‌بندی می‌شود؛ بخش اول با رنگ اصلی و بقیه با رنگ دوم نمایش داده می‌شوند.",
+      "ticketPlaceholderPublicId": "{publicId}",
+      "ticketPlaceholderTitle": "{title}",
+      "fontRequestPlaceholderFonts": "{fonts}",
+      "fontRequestPlaceholderCount": "{count}"
+    },
+    "save": "ذخیره تنظیمات",
+    "saving": "در حال ذخیره...",
+    "saved": "تنظیمات ذخیره شد.",
+    "donations": {
+      "title": "گزینه‌های حمایت",
+      "subtitle": "دکمه‌ها و قیمت‌های نمایش داده شده در ربات را ویرایش کنید.",
+      "fields": {
+        "title": "عنوان",
+        "emoji": "ایموجی",
+        "toman": "قیمت (تومان)",
+        "usd": "قیمت (دلار)"
+      },
+      "add": "افزودن گزینه",
+      "save": "ذخیره گزینه‌ها",
+      "saving": "در حال ذخیره...",
+      "saved": "گزینه‌های حمایت ذخیره شد.",
+      "empty": "هنوز گزینه‌ای تعریف نشده است."
+    }
+  },
+  "proxies": {
+    "title": "استخر پراکسی",
+    "add": "افزودن پراکسی",
+    "edit": "ویرایش پراکسی",
+    "delete": "حذف پراکسی",
+    "confirmDelete": "این پراکسی حذف شود؟",
+    "confirmReset": "آمار این پراکسی پاک‌سازی شود؟",
+    "fields": {
+      "name": "نام",
+      "url": "آدرس پراکسی",
+      "active": "فعال"
+    },
+    "columns": {
+      "name": "نام",
+      "url": "پراکسی",
+      "status": "وضعیت",
+      "success": "موفق",
+      "failure": "ناموفق",
+      "quality": "کیفیت",
+      "actions": "عملیات"
+    },
+    "status": {
+      "enabled": "فعال",
+      "disabled": "غیرفعال"
+    },
+    "actions": {
+      "edit": "ویرایش",
+      "delete": "حذف",
+      "quality": "جزئیات کیفیت",
+      "reset": "پاک‌سازی آمار"
+    },
+    "quality": {
+      "noData": "بدون داده",
+      "dialogTitle": "کیفیت پراکسی",
+      "successRate": "نرخ موفقیت",
+      "lastSuccess": "آخرین موفقیت",
+      "lastFailure": "آخرین خطا",
+      "lastError": "آخرین خطا"
+    }
+  },
+  "roles": {
+    "title": "نقش‌ها",
+    "add": "نقش جدید",
+    "edit": "ویرایش نقش",
+    "delete": "حذف نقش",
+    "create": "ایجاد",
+    "save": "ذخیره",
+    "fields": {
+      "name": "نام",
+      "key": "کلید",
+      "keyHint": "شناسه ثابت برای کنترل دسترسی (مثلاً dashboard.view). یکتا و قابل پیش‌بینی انتخاب کنید.",
+      "description": "توضیحات",
+      "permissions": "مجوزها"
+    }
+  },
+  "devops": {
+    "title": "Devops",
+    "subtitle": "پشتیبان‌گیری و مشاهده مصرف فضای ذخیره‌سازی.",
+    "health": {
+      "title": "سلامت سیستم",
+      "refresh": "بارگذاری مجدد",
+      "loading": "در حال بررسی سلامت سیستم...",
+      "empty": "هنوز داده‌ای از سلامت سیستم در دسترس نیست.",
+      "status": "وضعیت کلی",
+      "checkedAt": "زمان بررسی: {{value}}",
+      "backendUrl": "آدرس بک‌اند: {{value}}",
+      "dependencies": "سلامت وابستگی‌ها",
+      "emptyDependencies": "بررسی وابستگی‌ها در دسترس نیست.",
+      "dependencyUnknown": "وابستگی نامشخص",
+      "states": {
+        "ok": "سالم",
+        "degraded": "افت کیفیت",
+        "down": "قطع",
+        "up": "در دسترس",
+        "unknown": "نامشخص"
+      }
+    },
+    "backup": {
+      "title": "پشتیبان‌گیری پایگاه داده",
+      "description": "یک نسخه پشتیبان تهیه و دانلود کنید.",
+      "action": "دانلود نسخه پشتیبان",
+      "download": "دانلود نسخه پشتیبان",
+      "starting": "در حال شروع پشتیبان‌گیری...",
+      "progress": "پشتیبان‌گیری در حال انجام است...",
+      "ready": "نسخه پشتیبان آماده است. دانلود آغاز شد.",
+      "failed": "پشتیبان‌گیری ناموفق بود.",
+      "latestTitle": "آخرین پشتیبان‌های پایگاه داده",
+      "latestLoading": "در حال بارگذاری آخرین پشتیبان‌های پایگاه داده...",
+      "latestEmpty": "هنوز پشتیبان پایگاه داده‌ای ثبت نشده است."
+    },
+    "filesBackup": {
+      "title": "پشتیبان‌گیری فایل‌های مهم",
+      "description": "از uploads و .env یک فایل ZIP ساخته و دانلود کنید.",
+      "action": "دانلود پشتیبان فایل‌ها",
+      "download": "دانلود آرشیو",
+      "starting": "در حال شروع پشتیبان‌گیری فایل‌ها...",
+      "progress": "پشتیبان‌گیری فایل‌ها در حال انجام است...",
+      "ready": "پشتیبان فایل‌ها آماده است. دانلود آغاز شد.",
+      "failed": "پشتیبان‌گیری فایل‌ها ناموفق بود.",
+      "latestTitle": "آخرین پشتیبان‌های فایل‌ها",
+      "latestLoading": "در حال بارگذاری آخرین پشتیبان‌های فایل‌ها...",
+      "latestEmpty": "هنوز پشتیبان فایل‌ها ثبت نشده است."
+    },
+    "backupStates": {
+      "queued": "در صف",
+      "running": "در حال اجرا",
+      "completed": "تکمیل‌شده",
+      "failed": "ناموفق"
+    },
+    "backupList": {
+      "size": "حجم: {{value}}"
+    },
+    "maintenance": {
+      "title": "نگه‌داری نسخه‌های پشتیبان",
+      "description": "پاک‌سازی روزانه، نسخه‌های قدیمی را حذف می‌کند و نسخه‌های اخیر را نگه می‌دارد.",
+      "retentionLabel": "روزهای نگه‌داری",
+      "retentionHint": "نسخه‌های قدیمی‌تر از این مقدار، در پاک‌سازی حذف می‌شوند.",
+      "save": "ذخیره",
+      "saving": "در حال ذخیره...",
+      "running": "پاک‌سازی در حال اجرا است...",
+      "loading": "در حال بارگذاری گزارش‌های پاک‌سازی...",
+      "lastRunAt": "آخرین اجرا: {{value}}",
+      "logsTitle": "گزارش‌های پاک‌سازی",
+      "emptyLogs": "هنوز گزارشی ثبت نشده است.",
+      "validation": "روزهای نگه‌داری باید بین ۱ تا ۳۶۵ باشد.",
+      "states": {
+        "ok": "موفق",
+        "error": "خطا"
+      },
+      "logSummary": "تعداد {{deleted}} فایل قدیمی حذف شد (قدیمی={{stale}}، بررسی‌شده={{scanned}}، فعالِ نادیده‌گرفته={{skipped}}، نگه‌داری={{days}} روز)."
+    },
+    "storage": {
+      "title": "مصرف فضای ذخیره‌سازی",
+      "refresh": "بارگذاری مجدد",
+      "loading": "در حال دریافت آمار...",
+      "empty": "هنوز داده‌ای ثبت نشده است.",
+      "total": "جمع",
+      "updatedAt": "به‌روزرسانی: {{value}}"
+    },
+    "slowQueries": {
+      "title": "کوئری‌های کند پایگاه داده",
+      "subtitle": "کوئری‌های کند را ببینید و پلن اجرای آن‌ها را بررسی کنید.",
+      "listTitle": "کوئری‌های کند",
+      "refresh": "بارگذاری مجدد",
+      "loading": "در حال دریافت کوئری‌های کند...",
+      "empty": "هنوز کوئری کندی ثبت نشده است.",
+      "extensionDisabled": "افزونه pg_stat_statements روی پایگاه داده فعال نیست.",
+      "updatedAt": "به‌روزرسانی: {{value}}",
+      "showPlan": "پلن اجرا",
+      "planUnsupported": "بدون پلن",
+      "planTitle": "پلن اجرا",
+      "planLoading": "در حال دریافت پلن اجرا...",
+      "planGeneratedAt": "زمان تولید: {{value}}",
+      "columns": {
+        "query": "کوئری",
+        "calls": "تعداد اجرا",
+        "averageTime": "میانگین زمان",
+        "totalTime": "زمان کل",
+        "actions": "عملیات"
+      }
+    }
+  },
+  "permissions": {
+    "admin.all": "دسترسی کامل",
+    "dashboard.view": "مشاهده داشبورد",
+    "users.manage": "مدیریت کاربران",
+    "roles.manage": "مدیریت نقش‌ها",
+    "fonts.manage": "مدیریت فونت‌ها",
+    "fonts.link-stats": "آمار لینک فونت‌ها",
+    "fonts.sync": "همگام‌سازی فونت‌ها",
+    "fonts.preview-sync": "همگام‌سازی پیش‌نمایش فونت‌ها",
+    "donations.manage": "مدیریت حمایت‌های مالی",
+    "tickets.manage": "مدیریت تیکت‌ها",
+    "messages.manage": "مدیریت پیام‌ها",
+    "proxies.manage": "مدیریت پراکسی‌ها",
+    "settings.manage": "مدیریت تنظیمات",
+    "audit.view": "مشاهده گزارش ممیزی",
+    "activities.view": "مشاهده فعالیت‌ها",
+    "groups.manage": "مدیریت گروه‌ها",
+    "telegram-ads.manage": "مدیریت تبلیغات تلگرام",
+    "devops.manage": "مدیریت Devops",
+    "telegram.basic": "دسترسی پایه تلگرام",
+    "font-groups.delete": "حذف گروه‌های فونت",
+    "fonts.delete": "حذف فونت‌ها"
+  }
+}

@@ -1,0 +1,53 @@
+@import url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn/Vazirmatn-font-face.css');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply antialiased bg-slate-50 text-slate-900 transition-colors duration-300;
+  }
+
+  .dark body {
+    @apply bg-slate-950 text-slate-100;
+  }
+
+  :root[dir='rtl'] body,
+  :root[dir='rtl'] * {
+    font-family: 'Vazirmatn', 'Noto Sans Arabic', system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer components {
+  .panel {
+    @apply rounded-2xl border border-slate-200/80 bg-white/80 shadow-sm shadow-slate-900/5 backdrop-blur-sm transition-colors duration-300 dark:border-slate-800/70 dark:bg-slate-900/70 dark:shadow-black/30;
+  }
+
+  .card-row {
+    @apply rounded-xl border border-slate-100/80 bg-white/70 px-3 py-2 transition-colors duration-300 dark:border-slate-800/70 dark:bg-slate-900/70;
+  }
+
+  .markdown-editor .EasyMDEContainer {
+    @apply overflow-hidden rounded-xl border border-slate-200/80 bg-white/70 shadow-sm transition-colors duration-300 dark:border-slate-800/70 dark:bg-slate-900/60 dark:shadow-black/20;
+  }
+
+  .markdown-editor .editor-toolbar {
+    @apply border-b border-slate-200/80 bg-transparent text-slate-600 dark:border-slate-800/70 dark:text-slate-200;
+  }
+
+  .markdown-editor .editor-toolbar button {
+    @apply text-slate-700 hover:text-slate-900 dark:text-slate-200 dark:hover:text-white;
+  }
+
+  .markdown-editor .CodeMirror,
+  .markdown-editor .CodeMirror-scroll,
+  .markdown-editor .editor-preview,
+  .markdown-editor .editor-preview-side {
+    @apply bg-transparent text-inherit;
+  }
+
+  .markdown-editor .CodeMirror-gutters {
+    @apply bg-transparent border-none;
+  }
+}

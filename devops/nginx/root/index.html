@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Agent Boilerplate</title>
+    <meta
+      name="description"
+      content="Nx boilerplate with backend API, admin dashboard, and Telegram bot."
+    />
+    <style>
+      :root {
+        color-scheme: dark;
+      }
+      body {
+        margin: 0;
+        font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        background: radial-gradient(circle at 20% 20%, #1f2937 0%, #0b1220 35%, #030712 100%);
+        color: #e5e7eb;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+      }
+      .card {
+        width: min(720px, 100%);
+        background: rgba(15, 23, 42, 0.85);
+        border: 1px solid rgba(148, 163, 184, 0.25);
+        border-radius: 16px;
+        padding: 28px;
+        box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
+      }
+      h1 {
+        margin: 0 0 10px;
+        font-size: 1.8rem;
+      }
+      p {
+        margin: 0 0 18px;
+        color: #cbd5e1;
+        line-height: 1.6;
+      }
+      ul {
+        margin: 0 0 22px;
+        padding-left: 18px;
+      }
+      li {
+        margin: 8px 0;
+        color: #cbd5e1;
+      }
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      a {
+        display: inline-block;
+        text-decoration: none;
+        color: #e2e8f0;
+        background: #1d4ed8;
+        border: 1px solid #3b82f6;
+        padding: 10px 14px;
+        border-radius: 10px;
+        font-weight: 600;
+      }
+      a.secondary {
+        background: transparent;
+        border-color: rgba(148, 163, 184, 0.4);
+      }
+      code {
+        color: #93c5fd;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <h1>AI Agent Boilerplate</h1>
+      <p>
+        This instance is running with nginx in front of backend/admin services.
+      </p>
+      <ul>
+        <li>Backend API: <code>/api</code></li>
+        <li>Admin dashboard: <code>/area55</code></li>
+        <li>Uploads: <code>/uploads</code></li>
+      </ul>
+      <div class="links">
+        <a href="/area55">Open Admin</a>
+        <a class="secondary" href="/api/health">Backend Health</a>
+      </div>
+    </main>
+  </body>
+</html>

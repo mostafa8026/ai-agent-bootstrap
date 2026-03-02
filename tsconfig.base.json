@@ -1,0 +1,28 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "rootDir": ".",
+    "sourceMap": true,
+    "declaration": false,
+    "moduleResolution": "node",
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "resolveJsonModule": true,
+    "target": "es2015",
+    "module": "esnext",
+    "lib": ["es2020", "dom"],
+    "skipLibCheck": true,
+    "skipDefaultLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@app/telegram-html": ["libs/telegram-html/src/index.ts"],
+      "@app/i18n": ["libs/i18n/src/index.ts"],
+      "@app/utils": ["libs/utils/src/index.ts"],
+      "@app/utils/server": ["libs/utils/src/server.ts"],
+      "@app/openai": ["libs/openai/src/index.ts"],
+      "@app/shared": ["libs/shared/src/index.ts"]
+    }
+  },
+  "exclude": ["node_modules", "tmp"]
+}
