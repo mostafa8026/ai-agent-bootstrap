@@ -69,6 +69,28 @@ Nx-based starter for projects that need:
    npm run start:admin
    ```
 
+## Publish a `create-*` package
+This repo includes a ready initializer package in `create-ai-agent-bootstrap/`.
+
+1. Make sure the template source is correct in `create-ai-agent-bootstrap/bin/create-ai-agent-bootstrap.mjs`:
+   - `DEFAULT_TEMPLATE_REPO` should point to your public boilerplate repo.
+   - `DEFAULT_TEMPLATE_BRANCH` should point to your default template branch.
+2. Bump initializer version when releasing:
+   ```bash
+   cd create-ai-agent-bootstrap
+   npm version patch
+   ```
+3. Publish to npm:
+   ```bash
+   npm login
+   npm publish --access public
+   ```
+4. Consume it like `create-*` packages:
+   ```bash
+   npm create ai-agent-bootstrap@latest my-new-project
+   ```
+   This will create `./my-new-project` from the boilerplate and rename `package.json` to `my-new-project`.
+
 ## Useful scripts
 - `npm run build:backend`
 - `npm run build:bot`

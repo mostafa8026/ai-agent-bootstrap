@@ -1,0 +1,28 @@
+{
+  "name": "create-ai-agent-bootstrap",
+  "version": "0.1.1",
+  "description": "Scaffold a new project from ai-agent-bootstrap boilerplate",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "create-ai-agent-bootstrap": "./bin/create-ai-agent-bootstrap.mjs"
+  },
+  "files": [
+    "bin",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "create",
+    "scaffold",
+    "boilerplate",
+    "nx",
+    "nestjs",
+    "telegram"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
